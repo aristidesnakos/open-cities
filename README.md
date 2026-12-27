@@ -66,8 +66,8 @@ function groundHeight(t, x, y) {                     // nearest sample of the 30
 The full format is in [docs/FORMAT.md](docs/FORMAT.md). `index.html` is a complete working example
 (about 200 lines, three.js only).
 
-Stable URLs once the repository is public:
-`https://raw.githubusercontent.com/<owner>/open-cities/main/data/<cc>/<city>/centre/city.json`
+Stable URLs:
+`https://raw.githubusercontent.com/aristidesnakos/open-cities/main/data/<cc>/<city>/centre/city.json`
 
 ## Ask for a city
 
