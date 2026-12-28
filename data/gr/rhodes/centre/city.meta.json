@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:58:37Z",
+ "generated_at": "2026-12-28T03:19:04Z",
  "bbox_deg": [
   28.195,
   36.415,
@@ -8,7 +8,7 @@
  ],
  "extent_km2": 23.38,
  "land_km2": 11.83,
- "bytes": 552133,
+ "bytes": 552493,
  "bytes_per_key": {
   "schema": 15,
   "name": 11,
@@ -31,7 +31,7 @@
   "trees": 10748,
   "hills": 1417,
   "terrain": 64278,
-  "landmarks": 8673
+  "landmarks": 9037
  },
  "counts": {
   "proj": 4,
@@ -50,7 +50,7 @@
   "trees": 976,
   "hills": 1,
   "terrain": 7,
-  "landmarks": 36
+  "landmarks": 37
  },
  "building_stats": {
   "kinds": {
@@ -91,42 +91,54 @@
  },
  "landmarks": {
   "palace_of_the_grand_master": {
-   "score": null,
+   "score": 24.0,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:historic_site",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 23
   },
   "acropolis_of_rhodes": {
-   "score": null,
+   "score": 19.9,
    "pinned": true,
    "signals": [
     "footprint",
     "historic=archaeological_site",
     "large park",
     "place:historic_site",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 5
   },
   "archaeological_museum_hospital_of_the_kn": {
-   "score": null,
+   "score": 20.7,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=museum",
+    "names in several languages",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 12
   },
   "mandraki_harbour": {
-   "score": null,
+   "score": 5.5,
    "pinned": true,
    "signals": [
     "footprint",
@@ -134,42 +146,39 @@
     "size"
    ]
   },
-  "fort_of_st_nicholas": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "place:historic_site"
-   ]
-  },
   "aquarium_of_rhodes": {
-   "score": null,
+   "score": 14.7,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "plaza",
+    "names in several languages",
+    "sitelinks",
     "size",
-    "wikidata"
-   ]
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 11
   },
   "d_amboise_gate": {
-   "score": null,
+   "score": 5.5,
    "pinned": true,
    "signals": [
     "footprint",
+    "names in several languages",
     "place:historic_site",
     "size"
    ]
   },
   "roloi_clock_tower": {
-   "score": null,
+   "score": 3.0,
    "pinned": true,
    "signals": [
     "place:historic_site"
    ]
   },
   "hippocrates_square": {
-   "score": null,
+   "score": 5.5,
    "pinned": true,
    "signals": [
     "footprint",
@@ -179,17 +188,21 @@
    ]
   },
   "panagia_tou_kastrou": {
-   "score": null,
+   "score": 13.6,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 4
   },
   "panagia_tou_bourgou": {
-   "score": null,
+   "score": 5.3,
    "pinned": true,
    "signals": [
     "footprint",
@@ -199,36 +212,38 @@
    ]
   },
   "murat_reis_mosque": {
-   "score": null,
+   "score": 3.5,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
-    "place:muslim_place_of_worship",
+    "names in several languages",
     "size"
    ]
   },
   "jewish_museum_of_rhodes": {
-   "score": null,
+   "score": 3.0,
    "pinned": true,
    "signals": [
     "place:museum"
    ]
   },
   "diagoras_stadium": {
-   "score": null,
+   "score": 13.3,
    "pinned": true,
    "signals": [
     "footprint",
     "place:stadium_arena",
+    "sitelinks",
     "size",
     "stadium",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 4
   },
   "moat_of_medieval_city": {
-   "score": null,
+   "score": 6.5,
    "pinned": true,
    "signals": [
     "footprint",
@@ -238,7 +253,7 @@
    ]
   },
   "suleiman_mosque": {
-   "score": null,
+   "score": 2.3,
    "pinned": true,
    "signals": [
     "footprint",
@@ -247,44 +262,49 @@
    ]
   },
   "marine_gate": {
-   "score": null,
+   "score": 2.6,
    "pinned": true,
    "signals": [
     "footprint",
+    "names in several languages",
     "size"
    ]
   },
   "rodini_park": {
-   "score": null,
+   "score": 1.7,
    "pinned": true,
    "signals": [
     "footprint",
-    "large park",
-    "size",
-    "wikidata"
+    "size"
    ]
   },
   "muslim_library_of_hafiz_ahmed_aga": {
-   "score": null,
+   "score": 16.6,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 8
   },
   "de_milly_armory": {
-   "score": null,
+   "score": 6.1,
    "pinned": true,
    "signals": [
     "footprint",
+    "names in several languages",
     "place:historic_site",
     "size"
    ]
   },
   "museum_of_modern_greek_art": {
-   "score": null,
+   "score": 6.5,
    "pinned": true,
    "signals": [
     "footprint",
@@ -294,7 +314,7 @@
    ]
   },
   "national_theatre_of_rhodes": {
-   "score": null,
+   "score": 3.2,
    "pinned": true,
    "signals": [
     "footprint",
@@ -303,8 +323,18 @@
     "size"
    ]
   },
+  "byzantine_walls": {
+   "score": 4.2,
+   "pinned": true,
+   "signals": [
+    "city_wall",
+    "footprint",
+    "historic=citywalls",
+    "size"
+   ]
+  },
   "bastion_of_st_john": {
-   "score": null,
+   "score": 5.0,
    "pinned": true,
    "signals": [
     "city_wall",
@@ -314,17 +344,21 @@
    ]
   },
   "recep_pasha_mosque": {
-   "score": null,
+   "score": 12.5,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
     "place:muslim_place_of_worship",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 6
   },
   "eleftherias_square": {
-   "score": null,
+   "score": 3.8,
    "pinned": true,
    "signals": [
     "footprint",
@@ -333,7 +367,7 @@
    ]
   },
   "new_market_nea_agora": {
-   "score": null,
+   "score": 2.9,
    "pinned": true,
    "signals": [
     "footprint",
@@ -342,7 +376,7 @@
    ]
   },
   "rhodes_war_cemetery": {
-   "score": null,
+   "score": 3.5,
    "pinned": true,
    "signals": [
     "footprint",
@@ -352,23 +386,31 @@
    ]
   },
   "gate_of_st_athanasios": {
-   "score": null,
+   "score": 5.5,
    "pinned": true,
    "signals": [
     "footprint",
+    "names in several languages",
     "place:historic_site",
     "size"
    ]
   },
   "st_paul_s_gate": {
-   "score": null,
+   "score": 3.0,
+   "pinned": true,
+   "signals": [
+    "place:historic_site"
+   ]
+  },
+  "gate_of_st_john_koskinou_gate": {
+   "score": 3.0,
    "pinned": true,
    "signals": [
     "place:historic_site"
    ]
   },
   "del_carretto_bastion": {
-   "score": null,
+   "score": 4.1,
    "pinned": true,
    "signals": [
     "footprint",
@@ -377,7 +419,7 @@
    ]
   },
   "sound_and_light_garden": {
-   "score": null,
+   "score": 3.5,
    "pinned": true,
    "signals": [
     "footprint",
@@ -385,57 +427,76 @@
     "size"
    ]
   },
-  "agios_georgios": {
-   "score": 5.1,
+  "kahal_shalom_synagogue": {
+   "score": 13.5,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "place:jewish_place_of_worship",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 13
+  },
+  "st_francis_of_assisi_cathedral": {
+   "score": 16.5,
    "pinned": false,
    "signals": [
     "footprint",
     "kind=church",
+    "names in several languages",
+    "place:christian_place_of_worship",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 12
+  },
+  "governor_s_palace": {
+   "score": 13.7,
+   "pinned": false,
+   "signals": [
+    "footprint",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 5
   },
-  "agios_dimitrios": {
-   "score": 3.5,
+  "holy_trinity_church": {
+   "score": 11.8,
    "pinned": false,
    "signals": [
     "footprint",
     "kind=church",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 4
   },
-  "san_francesco": {
-   "score": 3.3,
+  "ibrahim_pasha_mosque": {
+   "score": 11.6,
    "pinned": false,
    "signals": [
     "footprint",
     "kind=church",
-    "place:christian_place_of_worship",
-    "size"
-   ]
-  },
-  "santa_maria": {
-   "score": 3.3,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "kind=church",
-    "place:christian_place_of_worship",
-    "size"
-   ]
-  },
-  "eisodia": {
-   "score": 3.1,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "kind=church",
-    "place:christian_place_of_worship",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 6
   }
  },
- "landmark_candidates": 54,
+ "landmark_candidates": 69,
  "landmark_pins_not_found": [],
  "quality": {
   "heights_measured": 0.0005,
@@ -447,11 +508,27 @@
    "Microsoft ML Buildings": 1737,
    "OpenStreetMap": 6579
   },
-  "landmarks_pinned": 31,
-  "landmarks_auto": 5
+  "landmarks_pinned": 33,
+  "landmarks_auto": 4
  },
- "elapsed_s": 1.5,
+ "landmark_enrichment": {
+  "wikipedia_articles": 28,
+  "wikipedia_matched": {
+   "new": 4,
+   "not a place": 6,
+   "inside": 4,
+   "name": 6,
+   "id": 2,
+   "gone": 1,
+   "names_not_checked": 0,
+   "title": 1
+  },
+  "osm_tagged_elements": 0,
+  "osm_only_candidates": 0,
+  "wikidata_items_counted": 0
+ },
+ "elapsed_s": 2.1,
  "validator": "pass",
- "bytes_gzip": 176852,
- "build": "2026-12-16.0-p1"
+ "bytes_gzip": 176999,
+ "build": "2026-12-16.0-p2"
 }

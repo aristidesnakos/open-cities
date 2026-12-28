@@ -5,7 +5,7 @@ local_lang = "en"
 country = "US"
 continent = "NA"
 tier = "reviewed"
-issues = ["Not found: Ghirardelli Square, Chase Center, Musée Mécanique, Salesforce Park. Union Square and Washington Square exist only as a station and a building, so they were left out.", "Bay Bridge is anchored where it meets the shore."]
+issues = ["No landmark entry: Chase Center. Salesforce Park is on the roof of the Salesforce Transit Center and has no entry of its own.", "Bay Bridge is anchored where it meets the shore."]
 tags = ["coastal", "hilly", "grid", "port"]
 
 [extents.centre]
@@ -14,7 +14,7 @@ origin = [37.788, -122.4075]                # lat, lon of local (0,0): Union Squ
 origin_name = "Union Square"
 
 [landmarks]
-limit = 42
+limit = 48
 pin = [
   "Coit Tower",
   "Transamerica Pyramid",
@@ -27,7 +27,7 @@ pin = [
   "Pier 39 Marina=Pier 39",
   "Lombard Street",
   "Grace Cathedral",
-  "Dragon",
+  "Dragon Gate=Chinatown Dragon Gate",
   "San Francisco Museum of Modern Art",
   "Asian Art Museum of San Francisco=Asian Art Museum",
   "War Memorial Opera House",
@@ -56,5 +56,9 @@ pin = [
   "Salesforce Transit Center",
   "Chinatown San Francisco=Chinatown",
   "Lefty O'Doul Bridge",
+  "Ghirardelli Square",
+  "Union Square",
+  "Washington Square",
+  "Musée Mécanique",
 ]
 drop = ["Bocce", "Marini Plaza", "Garage"]

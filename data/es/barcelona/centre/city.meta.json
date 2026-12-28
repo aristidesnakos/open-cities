@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:58:01Z",
+ "generated_at": "2026-12-28T03:19:00Z",
  "bbox_deg": [
   2.14,
   41.365,
@@ -8,7 +8,7 @@
  ],
  "extent_km2": 25.07,
  "land_km2": 22.66,
- "bytes": 2002530,
+ "bytes": 2004825,
  "bytes_per_key": {
   "schema": 15,
   "name": 14,
@@ -31,7 +31,7 @@
   "trees": 350519,
   "hills": 2,
   "terrain": 80306,
-  "landmarks": 15611
+  "landmarks": 17887
  },
  "counts": {
   "proj": 4,
@@ -50,7 +50,7 @@
   "trees": 28576,
   "hills": 0,
   "terrain": 7,
-  "landmarks": 44
+  "landmarks": 50
  },
  "building_stats": {
   "kinds": {
@@ -100,191 +100,251 @@
  "hills": {},
  "landmarks": {
   "sagrada_fam_lia": {
-   "score": null,
+   "score": 23.8,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
+    "names in several languages",
     "place:christian_place_of_worship",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 18
   },
   "casa_batll": {
-   "score": null,
+   "score": 23.9,
    "pinned": true,
    "signals": [
     "footprint",
     "heritage",
     "historic=heritage",
+    "mundane",
+    "names in several languages",
     "place:historic_site",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 49
   },
   "la_pedrera_casa_mil": {
-   "score": null,
+   "score": 20.0,
    "pinned": true,
    "signals": [
     "footprint",
-    "kind=civic",
-    "place:historic_site",
-    "place:museum",
-    "size"
-   ]
+    "heritage",
+    "historic=heritage",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 49
   },
   "pla_a_de_catalunya": {
-   "score": null,
+   "score": 18.2,
    "pinned": true,
    "signals": [
     "footprint",
     "plaza",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 35
   },
   "santa_maria_del_mar": {
-   "score": null,
+   "score": 21.1,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
+    "names in several languages",
     "place:art_gallery",
     "place:christian_place_of_worship",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 29
   },
   "palau_nacional_mnac": {
-   "score": null,
+   "score": 16.4,
    "pinned": true,
    "signals": [
     "footprint",
-    "place:historic_site",
-    "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 31
   },
   "magic_fountain_of_montju_c": {
-   "score": null,
+   "score": 19.2,
    "pinned": true,
    "signals": [
     "footprint",
     "heritage",
     "historic=yes",
+    "sitelinks",
     "size",
     "tourism=attraction",
-    "wikidata"
-   ]
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 24
   },
   "arenas_de_barcelona": {
-   "score": null,
+   "score": 3.0,
    "pinned": true,
    "signals": [
     "footprint",
+    "mundane",
     "place:historic_site",
     "place:museum",
     "size"
    ]
   },
   "triumphal_arch": {
-   "score": null,
+   "score": 22.1,
    "pinned": true,
    "signals": [
     "footprint",
+    "names in several languages",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 27
   },
   "columbus_monument": {
-   "score": null,
+   "score": 18.8,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 23
   },
   "mercat_de_sant_josep_la_boqueria": {
-   "score": null,
+   "score": 19.8,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 25
   },
   "gran_teatre_del_liceu": {
-   "score": null,
+   "score": 19.4,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:theatre_venue",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 26
   },
   "pla_a_reial": {
-   "score": null,
+   "score": 18.5,
    "pinned": true,
    "signals": [
     "footprint",
     "plaza",
+    "sitelinks",
     "size",
     "tourism=attraction",
-    "wikidata"
-   ]
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 16
   },
   "macba": {
-   "score": null,
+   "score": 23.3,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=museum",
+    "names in several languages",
     "place:museum",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 25
   },
   "barcelona_pavilion": {
-   "score": null,
+   "score": 18.4,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
     "place:historic_site",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 29
   },
   "royal_shipyards_drassanes": {
-   "score": null,
+   "score": 17.1,
    "pinned": true,
    "signals": [
     "footprint",
     "place:historic_site",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 14
   },
   "casa_de_les_punxes": {
-   "score": null,
+   "score": 17.2,
    "pinned": true,
    "signals": [
     "footprint",
     "historic=building",
     "kind=civic",
+    "names in several languages",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 13
   },
   "estaci_de_fran_a": {
-   "score": null,
+   "score": 7.5,
    "pinned": true,
    "signals": [
     "footprint",
@@ -296,78 +356,113 @@
    ]
   },
   "la_monumental": {
-   "score": null,
+   "score": 18.8,
    "pinned": true,
    "signals": [
     "footprint",
     "place:museum",
+    "place:stadium_arena",
+    "sitelinks",
+    "size",
+    "stadium",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 15
+  },
+  "parc_de_la_ciutadella": {
+   "score": 16.7,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "large park",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 24
+  },
+  "castle_of_the_three_dragons": {
+   "score": 19.4,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "names in several languages",
+    "place:monument",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 15
+  },
+  "museu_picasso": {
+   "score": 3.0,
+   "pinned": true,
+   "signals": [
+    "place:museum"
+   ]
+  },
+  "olympic_stadium_llu_s_companys": {
+   "score": 6.5,
+   "pinned": true,
+   "signals": [
+    "footprint",
     "place:stadium_arena",
     "size",
     "stadium",
     "wikidata"
    ]
   },
-  "parc_de_la_ciutadella_cascada": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "footprint",
-    "large park",
-    "size",
-    "wikidata"
-   ]
-  },
-  "castle_of_the_three_dragons": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "footprint",
-    "place:monument",
-    "place:museum",
-    "size"
-   ]
-  },
-  "museu_picasso": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "place:museum"
-   ]
-  },
   "gl_ries_tower": {
-   "score": null,
+   "score": 21.7,
    "pinned": true,
    "signals": [
     "footprint",
+    "mundane",
+    "names in several languages",
     "place:monument",
-    "size"
-   ]
-  },
-  "font_de_canaletes": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "place:historic_site",
+    "sitelinks",
+    "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 40
+  },
+  "font_de_canaletes": {
+   "score": 11.6,
+   "pinned": true,
+   "signals": [
+    "sitelinks",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 14
   },
   "palau_g_ell": {
-   "score": null,
+   "score": 18.7,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 31
   },
   "pla_a_d_espanya": {
-   "score": null,
+   "score": 11.7,
    "pinned": true,
    "signals": [
     "footprint",
     "historic=monument",
     "kind=civic",
+    "names in several languages",
     "size",
     "tourism=attraction",
     "wikidata",
@@ -375,113 +470,166 @@
    ]
   },
   "palau_reial_major": {
-   "score": null,
+   "score": 18.1,
    "pinned": true,
    "signals": [
     "footprint",
     "place:historic_site",
     "place:monument",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 20
   },
   "santa_maria_del_pi": {
-   "score": null,
+   "score": 21.1,
    "pinned": true,
    "signals": [
     "footprint",
     "historic=monument",
     "kind=church",
+    "names in several languages",
     "place:christian_place_of_worship",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 17
   },
   "torre_de_jaume_i": {
-   "score": null,
+   "score": 17.3,
    "pinned": true,
    "signals": [
     "footprint",
     "heritage",
     "historic=tower",
     "place:monument",
+    "sitelinks",
     "size",
-    "wikidata"
-   ]
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 8
   },
   "palau_de_la_generalitat_de_catalunya": {
-   "score": null,
+   "score": 17.1,
    "pinned": true,
    "signals": [
     "footprint",
     "place:monument",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 14
+  },
+  "casa_amatller": {
+   "score": 17.3,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "mundane",
+    "names in several languages",
+    "place:historic_site",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 20
   },
   "palau_del_parlament_de_catalunya": {
-   "score": null,
+   "score": 12.9,
    "pinned": true,
    "signals": [
     "footprint",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 9
   },
   "mercat_de_sant_antoni": {
-   "score": null,
+   "score": 1.5,
    "pinned": true,
    "signals": [
     "footprint",
+    "mundane",
     "size",
     "wikidata"
    ]
   },
   "poble_espanyol": {
-   "score": null,
+   "score": 3.0,
    "pinned": true,
    "signals": [
     "place:museum"
    ]
   },
   "fundaci_joan_mir": {
-   "score": null,
+   "score": 22.3,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 30
   },
   "barcelona_cathedral": {
-   "score": null,
+   "score": 22.8,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
+    "names in several languages",
     "place:christian_place_of_worship",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 42
   },
   "barcelona_aquarium": {
-   "score": null,
+   "score": 15.6,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 20
   },
   "sant_pau_del_camp": {
-   "score": null,
+   "score": 14.0,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
     "place:christian_place_of_worship",
+    "sitelinks",
     "size",
-    "wikidata"
-   ]
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 9
   },
   "barceloneta_beach": {
-   "score": null,
+   "score": 6.0,
    "pinned": true,
    "signals": [
     "footprint",
@@ -490,15 +638,8 @@
     "wikipedia"
    ]
   },
-  "montju_c_castle": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "place:museum"
-   ]
-  },
   "roman_walls_of_barcelona": {
-   "score": null,
+   "score": 10.5,
    "pinned": true,
    "signals": [
     "city_wall",
@@ -506,59 +647,132 @@
     "historic=citywalls",
     "place:christian_place_of_worship",
     "place:monument",
-    "place:museum",
     "wikidata",
     "wikipedia"
    ]
   },
   "torre_de_sant_sebasti": {
-   "score": null,
+   "score": 17.0,
    "pinned": true,
    "signals": [
     "footprint",
     "heritage",
     "historic=tower",
     "place:historic_site",
+    "sitelinks",
     "size",
-    "wikidata"
-   ]
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 7
   },
   "dona_i_ocell": {
-   "score": null,
+   "score": 16.6,
    "pinned": true,
    "signals": [
     "footprint",
     "place:historic_site",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 20
   },
   "golden_fish": {
-   "score": null,
+   "score": 10.1,
    "pinned": true,
    "signals": [
     "footprint",
+    "names in several languages",
     "place:monument",
     "size",
     "wikidata",
     "wikipedia"
    ]
   },
-  "water_tower_for_la_catalana_de_gas_compa": {
-   "score": 10.1,
+  "palau_de_la_m_sica_catalana": {
+   "score": 16.5,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 43
+  },
+  "casa_vicens": {
+   "score": 21.2,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "names in several languages",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 32
+  },
+  "basilica_of_our_lady_of_mercy": {
+   "score": 17.1,
    "pinned": false,
    "signals": [
     "footprint",
-    "place:historic_site",
+    "kind=church",
+    "place:christian_place_of_worship",
+    "place:monument",
+    "sitelinks",
     "size",
-    "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 13
+  },
+  "library_of_catalonia": {
+   "score": 16.8,
+   "pinned": false,
+   "signals": [
+    "place:museum",
+    "sitelinks",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 30
+  },
+  "museu_de_la_xocolata": {
+   "score": 16.8,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 16
+  },
+  "sagrada_fam_lia_schools": {
+   "score": 15.8,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "place:historic_site",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 7
   }
  },
- "landmark_candidates": 603,
+ "landmark_candidates": 457,
  "landmark_pins_not_found": [],
  "quality": {
   "heights_measured": 0.1472,
@@ -571,11 +785,27 @@
    "Microsoft ML Buildings": 271,
    "Instituto Geográfico Nacional (España)": 350
   },
-  "landmarks_pinned": 43,
-  "landmarks_auto": 1
+  "landmarks_pinned": 46,
+  "landmarks_auto": 4
  },
- "elapsed_s": 4.7,
+ "landmark_enrichment": {
+  "wikipedia_articles": 352,
+  "wikipedia_matched": {
+   "name": 64,
+   "id": 49,
+   "new": 39,
+   "inside": 17,
+   "not a place": 93,
+   "gone": 1,
+   "names_not_checked": 0,
+   "title": 3
+  },
+  "osm_tagged_elements": 0,
+  "osm_only_candidates": 0,
+  "wikidata_items_counted": 0
+ },
+ "elapsed_s": 4.3,
  "validator": "pass",
- "bytes_gzip": 645131,
- "build": "2026-12-16.0-p1"
+ "bytes_gzip": 645945,
+ "build": "2026-12-16.0-p2"
 }

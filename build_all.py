@@ -10,7 +10,7 @@ sys.path.insert(0, os.path.join(ROOT, "cityslice"))
 import build as B, preview, overture
 import validate as V
 
-BUILD = overture.RELEASE + "-p1"
+BUILD = overture.RELEASE + "-p2"
 
 
 def build_city(path):
@@ -20,7 +20,8 @@ def build_city(path):
         out = os.path.join(ROOT, "data", path, ext)
         city, meta, ranked = B.build(path.replace("/", "-"), tuple(e["bbox"]), out, origin=tuple(e["origin"]),
                                      cache=os.path.join(ROOT, "cache", path.replace("/", "-") + "-" + ext),
-                                     landmarks=lm.get("limit", 40), pin=lm.get("pin", ()), drop=lm.get("drop", ()))
+                                     landmarks=lm.get("limit", 40), pin=lm.get("pin", ()), drop=lm.get("drop", ()),
+                                     lang=rec["local_lang"], city_name=lm.get("city_name", rec["name"]))
         ov = e.get("overlay")
         if ov:                                              # hand-curated layers replace the automatic ones (same frame required)
             o = json.load(open(os.path.join(ROOT, "cities", path, ov)))

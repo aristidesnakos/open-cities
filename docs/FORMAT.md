@@ -73,7 +73,7 @@ const kind = city.bk[row[0]], height = row[1];
 - **Building height `h`**: the source's measured height; else its floor count x 3.2 m; else an **estimate**. The estimate for homes and commercial buildings is the median floor count of the 8 nearest buildings that do have data within 400 m, moved up or down one floor by a fixed hash of the building id, so it is the same on every build. Other kinds get a kind-specific range. `city.meta.json` gives the share of each per city; in some cities almost every height is an estimate.
 - **Building kind**: from the source's class. Most footprints have none and default to `res`.
 - **Terrain**: Copernicus GLO-30, a 30 m *surface* model. Roofs and tree canopy leak into it in dense areas, and sharp summits are flattened by several metres.
-- **Landmarks**: named features ranked by notability signals, with a reviewer's pins on top in reviewed cities. `city.meta.json` says which are pinned.
+- **Landmarks**: named features ranked mainly by the number of Wikipedia language editions covering them, with a reviewer's pins on top in reviewed cities. `city.meta.json` says which are pinned.
 - **Districts**: neighbourhood polygons where the source has them (`src: "osm"`), otherwise cells derived from neighbourhood centre points (`src: "derived"`). They do not always cover the whole extent.
 
 ## `city.meta.json`

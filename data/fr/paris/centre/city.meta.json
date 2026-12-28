@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:58:13Z",
+ "generated_at": "2026-12-28T03:08:06Z",
  "bbox_deg": [
   2.285,
   48.835,
@@ -8,7 +8,7 @@
  ],
  "extent_km2": 40.4,
  "land_km2": 40.4,
- "bytes": 4294501,
+ "bytes": 4299524,
  "bytes_per_key": {
   "schema": 15,
   "name": 10,
@@ -31,7 +31,7 @@
   "trees": 729765,
   "hills": 2,
   "terrain": 137087,
-  "landmarks": 27196
+  "landmarks": 32216
  },
  "counts": {
   "proj": 4,
@@ -50,7 +50,7 @@
   "trees": 57081,
   "hills": 0,
   "terrain": 7,
-  "landmarks": 50
+  "landmarks": 55
  },
  "building_stats": {
   "kinds": {
@@ -142,98 +142,118 @@
  "hills": {},
  "landmarks": {
   "eiffel_tower": {
-   "score": null,
+   "score": 30.1,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:historic_site",
     "place:monument",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 177
   },
   "notre_dame_cathedral": {
-   "score": null,
+   "score": 26.3,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
-    "place:christian_place_of_worship",
-    "place:historic_site",
-    "place:museum",
+    "names in several languages",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 116
   },
   "louvre": {
-   "score": null,
+   "score": 8.0,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "place:christian_place_of_worship",
-    "place:historic_site",
-    "place:museum",
+    "names in several languages",
     "size"
    ]
   },
   "arc_de_triomphe": {
-   "score": null,
+   "score": 24.1,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "place:monument",
-    "place:museum",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 85
   },
   "basilica_of_the_sacred_heart_of_paris": {
-   "score": null,
+   "score": 11.5,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
+    "names in several languages",
     "place:christian_place_of_worship",
     "place:historic_site",
     "size"
    ]
   },
   "pantheon": {
-   "score": null,
+   "score": 26.3,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
+    "names in several languages",
     "place:historic_site",
     "place:monument",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 60
   },
   "centre_pompidou": {
-   "score": null,
+   "score": 26.9,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:museum",
+    "sitelinks",
     "size",
-    "wikidata"
-   ]
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 62
   },
   "mus_e_d_orsay": {
-   "score": null,
+   "score": 27.4,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=museum",
-    "place:museum",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 120
   },
   "place_de_la_concorde": {
-   "score": null,
+   "score": 26.3,
    "pinned": true,
    "signals": [
     "footprint",
@@ -241,397 +261,549 @@
     "place:historic_site",
     "place:monument",
     "plaza",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 60
   },
   "sainte_chapelle": {
-   "score": null,
+   "score": 23.7,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
+    "names in several languages",
     "place:christian_place_of_worship",
-    "size"
-   ]
-  },
-  "op_ra_garnier": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "footprint",
-    "kind=civic",
-    "size"
-   ]
-  },
-  "h_tel_de_ville": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "footprint",
-    "kind=civic",
-    "place:museum",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 57
   },
-  "h_tel_des_invalides": {
-   "score": null,
+  "op_ra_garnier": {
+   "score": 20.4,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 61
+  },
+  "h_tel_de_ville": {
+   "score": 25.3,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 36
+  },
+  "h_tel_des_invalides": {
+   "score": 17.3,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 6
   },
   "la_madeleine": {
-   "score": null,
+   "score": 18.8,
    "pinned": true,
    "signals": [
     "footprint",
     "heritage",
     "historic=yes",
     "kind=church",
+    "names in several languages",
     "place:monument",
+    "sitelinks",
     "size",
-    "wikidata"
-   ]
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 4
   },
   "tuileries_garden": {
-   "score": null,
+   "score": 22.6,
    "pinned": true,
    "signals": [
     "footprint",
     "heritage",
     "large park",
     "place:historic_site",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 47
   },
   "luxembourg_palace": {
-   "score": null,
+   "score": 23.4,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 52
   },
-  "jardin_du_luxembourg_paris": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "place:historic_site"
-   ]
-  },
-  "great_palace": {
-   "score": null,
+  "luxembourg_garden": {
+   "score": 24.3,
    "pinned": true,
    "signals": [
     "footprint",
-    "kind=civic",
+    "large park",
     "place:museum",
-    "size"
-   ]
-  },
-  "museum_of_fine_arts_of_the_city_of_paris": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "footprint",
-    "kind=museum",
-    "size"
-   ]
-  },
-  "vend_me_column": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "footprint",
-    "plaza",
+    "place:theatre_venue",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
+   ],
+   "wikipedias": 50
+  },
+  "great_palace": {
+   "score": 21.8,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 50
+  },
+  "museum_of_fine_arts_of_the_city_of_paris": {
+   "score": 22.6,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "kind=museum",
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 47
+  },
+  "vend_me_column": {
+   "score": 3.5,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "names in several languages",
+    "size"
    ]
   },
   "place_de_la_bastille": {
-   "score": null,
+   "score": 22.3,
    "pinned": true,
    "signals": [
     "footprint",
     "place:historic_site",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 84
   },
   "saint_jacques_tower": {
-   "score": null,
+   "score": 24.6,
    "pinned": true,
    "signals": [
     "footprint",
     "heritage",
     "kind=civic",
+    "names in several languages",
     "place:monument",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 27
   },
   "saint_sulpice": {
-   "score": null,
+   "score": 22.3,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
+    "names in several languages",
     "place:christian_place_of_worship",
     "place:historic_site",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 36
   },
   "palais_de_chaillot": {
-   "score": null,
+   "score": 23.7,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "place:historic_site",
+    "names in several languages",
     "place:museum",
     "place:theatre_venue",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 34
   },
   "palais_royal": {
-   "score": null,
+   "score": 26.6,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
     "large park",
+    "names in several languages",
     "place:historic_site",
     "place:monument",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 47
   },
   "conciergerie": {
-   "score": null,
+   "score": 20.4,
    "pinned": true,
    "signals": [
-    "place:monument"
-   ]
+    "footprint",
+    "place:christian_place_of_worship",
+    "place:monument",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 43
   },
   "orangerie_museum": {
-   "score": null,
+   "score": 24.5,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=museum",
+    "names in several languages",
     "place:museum",
+    "sitelinks",
     "size",
-    "wikidata"
-   ]
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 35
   },
-  "arc_de_triomphe_du_carrousel": {
-   "score": null,
+  "luxor_obelisk": {
+   "score": 18.4,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
+    "place:historic_site",
     "place:monument",
-    "plaza",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 5
+  },
+  "arc_de_triomphe_du_carrousel": {
+   "score": 18.6,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 39
   },
   "pont_neuf": {
-   "score": null,
+   "score": 20.9,
    "pinned": true,
    "signals": [
     "footprint",
     "heritage",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 43
   },
   "institut_de_france": {
-   "score": null,
+   "score": 14.9,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
     "place:art_gallery",
     "place:historic_site",
+    "sitelinks",
     "size",
-    "wikidata"
-   ]
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 5
   },
   "saint_germain_des_pr_s": {
-   "score": null,
+   "score": 18.8,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
     "place:christian_place_of_worship",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 38
   },
   "pont_alexandre_iii": {
-   "score": null,
+   "score": 18.4,
    "pinned": true,
    "signals": [
     "footprint",
     "heritage",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 44
   },
   "mus_e_de_cluny": {
-   "score": null,
+   "score": 20.4,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
     "place:museum",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 31
   },
   "montparnasse_tower": {
-   "score": null,
+   "score": 25.6,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:monument",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 47
   },
   "lys_e_palace": {
-   "score": null,
+   "score": 21.0,
    "pinned": true,
    "signals": [
     "footprint",
+    "mundane",
+    "names in several languages",
+    "sitelinks",
     "size",
-    "wikidata"
-   ]
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 64
   },
   "palais_bourbon": {
-   "score": null,
+   "score": 20.8,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 42
   },
   "saint_eustache": {
-   "score": null,
+   "score": 20.1,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
+    "names in several languages",
     "place:christian_place_of_worship",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 33
   },
   "gare_du_nord": {
-   "score": null,
+   "score": 19.6,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 46
   },
   "gare_de_lyon": {
-   "score": null,
+   "score": 22.1,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 39
   },
   "mus_e_rodin": {
-   "score": null,
+   "score": 3.0,
    "pinned": true,
    "signals": [
     "place:museum"
    ]
   },
-  "mus_e_du_quai_branly": {
-   "score": null,
+  "mus_e_du_quai_branly_jacques_chirac": {
+   "score": 19.8,
    "pinned": true,
    "signals": [
-    "place:museum"
-   ]
+    "footprint",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 36
   },
   "mus_e_national_picasso": {
-   "score": null,
+   "score": 3.0,
    "pinned": true,
    "signals": [
     "place:museum"
    ]
   },
   "galeries_lafayette": {
-   "score": null,
+   "score": 2.5,
    "pinned": true,
    "signals": [
     "footprint",
+    "mundane",
+    "names in several languages",
     "place:art_gallery",
     "size"
    ]
   },
   "bourse_de_commerce": {
-   "score": null,
+   "score": 16.7,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 10
   },
   "moulin_de_la_galette": {
-   "score": null,
+   "score": 17.3,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 21
   },
   "val_de_gr_ce": {
-   "score": null,
+   "score": 16.3,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
     "place:christian_place_of_worship",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 16
   },
   "porte_saint_denis": {
-   "score": null,
+   "score": 25.8,
    "pinned": true,
    "signals": [
     "city_wall",
@@ -639,56 +811,118 @@
     "heritage",
     "historic=city_gate",
     "kind=civic",
+    "names in several languages",
     "place:monument",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 25
   },
   "trocad_ro_gardens": {
-   "score": null,
+   "score": 16.3,
    "pinned": true,
    "signals": [
     "footprint",
     "large park",
-    "place:museum",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 21
   },
-  "r_publique": {
-   "score": 14.5,
+  "place_des_vosges": {
+   "score": 14.6,
+   "pinned": true,
+   "signals": [
+    "sitelinks",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 39
+  },
+  "moulin_rouge": {
+   "score": 18.0,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 53
+  },
+  "champ_de_mars": {
+   "score": 24.6,
    "pinned": false,
    "signals": [
     "footprint",
-    "heritage",
-    "kind=civic",
-    "place:monument",
-    "plaza",
+    "large park",
+    "place:historic_site",
+    "place:theatre_venue",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 56
   },
-  "enceinte_de_philippe_auguste": {
-   "score": 13.6,
+  "place_de_la_r_publique": {
+   "score": 24.4,
    "pinned": false,
    "signals": [
-    "city_wall",
     "footprint",
-    "historic=wall",
+    "heritage",
     "place:historic_site",
     "place:monument",
+    "place:theatre_venue",
+    "plaza",
+    "sitelinks",
+    "size",
+    "tourism=attraction",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 31
+  },
+  "palais_de_justice": {
+   "score": 24.4,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "place:historic_site",
+    "place:monument",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 26
+  },
+  "palais_de_tokyo": {
+   "score": 24.2,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 34
   }
  },
- "landmark_candidates": 1372,
+ "landmark_candidates": 1237,
  "landmark_pins_not_found": [],
  "quality": {
   "heights_measured": 0.035,
@@ -700,11 +934,27 @@
    "OpenStreetMap": 50361,
    "Microsoft ML Buildings": 340
   },
-  "landmarks_pinned": 48,
-  "landmarks_auto": 2
+  "landmarks_pinned": 51,
+  "landmarks_auto": 4
  },
- "elapsed_s": 9.4,
+ "landmark_enrichment": {
+  "wikipedia_articles": 1620,
+  "wikipedia_matched": {
+   "name": 295,
+   "not a place": 679,
+   "id": 159,
+   "new": 144,
+   "inside": 21,
+   "gone": 4,
+   "names_not_checked": 0,
+   "title": 3
+  },
+  "osm_tagged_elements": 0,
+  "osm_only_candidates": 0,
+  "wikidata_items_counted": 0
+ },
+ "elapsed_s": 56.2,
  "validator": "pass",
- "bytes_gzip": 1392407,
- "build": "2026-12-16.0-p1"
+ "bytes_gzip": 1393930,
+ "build": "2026-12-16.0-p2"
 }

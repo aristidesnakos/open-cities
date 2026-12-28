@@ -5,7 +5,7 @@ local_lang = "ca"
 country = "ES"
 continent = "EU"
 tier = "reviewed"
-issues = ["Not found: Palau de la Música, Palau Sant Jordi."]
+issues = ["No landmark entry: Palau Sant Jordi.", "Montjuïc Castle lies just south of the extent."]
 tags = ["coastal", "grid", "port", "metro"]
 
 [extents.centre]
@@ -14,11 +14,11 @@ origin = [41.387, 2.17]                # lat, lon of local (0,0): Plaça de Cata
 origin_name = "Plaça de Catalunya"
 
 [landmarks]
-limit = 44
+limit = 50
 pin = [
   "Basilica of the Holy Family=Sagrada Família",
   "Batlló House=Casa Batlló",
-  "La Pedrera - Casa Milà",
+  "La Pedrera=La Pedrera - Casa Milà",
   "Catalonia Square=Plaça de Catalunya",
   "Santa Maria del Mar",
   "Palau Nacional=Palau Nacional (MNAC)",
@@ -35,7 +35,7 @@ pin = [
   "Casa de les Punxes",
   "Estació de França",
   "La Monumental",
-  "Cascada del Parc de la Ciutadella=Parc de la Ciutadella (Cascada)",
+  "Parc de la Ciutadella",
   "Castle of the Three Dragons",
   "Museu Picasso de Barcelona=Museu Picasso",
   "Olympic Stadium Lluís Companys",
@@ -47,7 +47,7 @@ pin = [
   "Parròquia Basílica de Santa Maria del Pi=Santa Maria del Pi",
   "Torre de Jaume I",
   "Palau de la Generalitat",
-  "Casa Amatller",
+  "Casa Amatller=Casa Amatller",
   "Parlament",
   "Mercat de Sant Antoni",
   "Poble Espanyol",
@@ -56,10 +56,11 @@ pin = [
   "l'Aquàrium de Barcelona=Barcelona Aquarium",
   "Sant Pau del Camp",
   "Platja de la Barceloneta=Barceloneta Beach",
-  "Castell de Monjuic=Montjuïc Castle",
   "Roman walls of Barcelona",
   "Torre de Sant Sebastià",
   "Dona i Ocell",
   "Golden Fish",
+  "Palau de la Música Catalana",
+  "Casa Vicens",
 ]
-drop = ["^Jardins de", "Pla de Palau", "^Roman Wall$"]
+drop = ["^Palau Nacional$", "^Jardins de", "Pla de Palau", "^Roman Wall$"]

@@ -5,7 +5,7 @@ local_lang = "pt"
 country = "BR"
 continent = "SA"
 tier = "reviewed"
-issues = ["Not found: Conjunto Nacional, Japan House, Centro Cultural São Paulo.", "5 % of footprints are machine-traced."]
+issues = ["No landmark entry: Japan House.", "5 % of footprints are machine-traced."]
 tags = ["hilly", "metro"]
 
 [extents.centre]
@@ -14,7 +14,7 @@ origin = [-23.5505, -46.6333]                # lat, lon of local (0,0): Praça d
 origin_name = "Praça da Sé"
 
 [landmarks]
-limit = 40
+limit = 44
 pin = [
   "São Paulo Museum of Art=MASP (São Paulo Museum of Art)",
   "Sé Square=Praça da Sé",
@@ -54,5 +54,7 @@ pin = [
   "Instituto Moreira Salles - IMS Paulista=IMS Paulista",
   "Museu Judaico de São Paulo",
   "Praça do Patriarca",
+  "Conjunto Nacional",
+  "São Paulo Cultural Center",
 ]
 drop = ["Bicicletário", "Complexo Hospitalar", "Ciências Médicas", "Beneficiencia", "Mirante do Parque", "Ginásio", "Construção", "Nações Unidas"]

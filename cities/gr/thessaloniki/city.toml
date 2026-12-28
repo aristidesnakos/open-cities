@@ -5,7 +5,7 @@ local_lang = "el"
 country = "GR"
 continent = "EU"
 tier = "reviewed"
-issues = ["No hills are detected (the upper town rises steadily, without separate summits). The terrain grid still carries the slope.", "Not found in the source under any name tried: Acheiropoietos, Hosios David, Kapani market, the Umbrellas sculpture, the Alexander statue.", "About 10 % of heights are real."]
+issues = ["No hills are detected (the upper town rises steadily, without separate summits). The terrain grid still carries the slope.", "About 10 % of heights are real."]
 tags = ["coastal", "port", "hilly", "metro"]
 
 [extents.centre]
@@ -14,7 +14,7 @@ origin = [40.6325, 22.9409]                # lat, lon of local (0,0): Aristotelo
 origin_name = "Aristotelous Square"
 
 [landmarks]
-limit = 40
+limit = 42
 pin = [
   "Λευκός Πύργος=White Tower",
   "Αψίδα Γαλερίου=Arch of Galerius (Kamara)",
@@ -51,5 +51,10 @@ pin = [
   "Platia Navarinou=Navarinou Square (Palace of Galerius)",
   "Thessaloniki Museum of Cinema",
   "Mitropoli Thessalonikis=Metropolitan Cathedral",
+  "Church of the Acheiropoietos",
+  "Church of Hosios David",
+  "Alexander the Great Statue",
+  "Ομπρέλες=The Umbrellas (Zongolopoulos)",
+  "Καπάνι (Αγορά Βλάλη)=Kapani Market",
 ]
 drop = ["PEiRAMATIKO", "Parko Georgiou"]

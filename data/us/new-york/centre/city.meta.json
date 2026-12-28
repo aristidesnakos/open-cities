@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:59:04Z",
+ "generated_at": "2026-12-28T03:18:54Z",
  "bbox_deg": [
   -74.02,
   40.7,
@@ -8,7 +8,7 @@
  ],
  "extent_km2": 42.68,
  "land_km2": 30.32,
- "bytes": 2113635,
+ "bytes": 2115394,
  "bytes_per_key": {
   "schema": 15,
   "name": 13,
@@ -31,7 +31,7 @@
   "trees": 208602,
   "hills": 13638,
   "terrain": 123595,
-  "landmarks": 11926
+  "landmarks": 13666
  },
  "counts": {
   "proj": 4,
@@ -50,7 +50,7 @@
   "trees": 16737,
   "hills": 13,
   "terrain": 7,
-  "landmarks": 44
+  "landmarks": 46
  },
  "building_stats": {
   "kinds": {
@@ -127,463 +127,642 @@
  },
  "landmarks": {
   "empire_state_building": {
-   "score": null,
+   "score": 22.9,
    "pinned": true,
    "signals": [
     "footprint",
+    "mundane",
+    "names in several languages",
     "place:theatre_venue",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 119
   },
   "grand_central_terminal": {
-   "score": null,
+   "score": 21.9,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "place:historic_site",
-    "place:monument",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 51
   },
   "one_world_trade_center": {
-   "score": null,
+   "score": 21.4,
    "pinned": true,
    "signals": [
     "footprint",
-    "size"
-   ]
+    "mundane",
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 72
   },
   "9_11_memorial_museum": {
-   "score": null,
+   "score": 24.1,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=museum",
+    "names in several languages",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 34
   },
   "brooklyn_bridge": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "wikidata",
-    "wikipedia"
-   ]
-  },
-  "times_square_20_times_square": {
-   "score": null,
+   "score": 8.5,
    "pinned": true,
    "signals": [
     "footprint",
-    "heritage",
-    "place:historic_site",
-    "plaza",
-    "size",
-    "wikidata",
-    "wikipedia"
-   ]
-  },
-  "30_rockefeller_plaza": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "footprint",
-    "place:historic_site",
-    "size",
-    "wikidata",
-    "wikipedia"
-   ]
-  },
-  "flatiron_building": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "footprint",
-    "place:historic_site",
-    "size"
-   ]
-  },
-  "bryant_park": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "footprint",
-    "heritage",
-    "large park",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
    ]
   },
+  "times_square": {
+   "score": 22.8,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "plaza",
+    "sitelinks",
+    "size",
+    "tourism=attraction",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 71
+  },
+  "30_rockefeller_plaza": {
+   "score": 17.2,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "mundane",
+    "place:historic_site",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 35
+  },
+  "flatiron_building": {
+   "score": 20.8,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "mundane",
+    "names in several languages",
+    "place:historic_site",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 50
+  },
+  "bryant_park": {
+   "score": 22.9,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "heritage",
+    "large park",
+    "place:historic_site",
+    "sitelinks",
+    "size",
+    "tourism=attraction",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 22
+  },
   "washington_square_arch": {
-   "score": null,
+   "score": 12.5,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "large park",
-    "place:monument",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 11
   },
   "united_nations_headquarters": {
-   "score": null,
+   "score": 20.9,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
     "large park",
+    "names in several languages",
     "place:historic_site",
-    "size"
-   ]
-  },
-  "madison_square_garden": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "footprint",
-    "kind=civic",
-    "place:stadium_arena",
-    "size"
-   ]
-  },
-  "st_patrick_s_cathedral": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "footprint",
-    "kind=church",
-    "place:christian_place_of_worship",
-    "size"
-   ]
-  },
-  "trinity_church": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "footprint",
-    "kind=church",
-    "place:christian_place_of_worship",
-    "size"
-   ]
-  },
-  "new_york_stock_exchange": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "footprint",
-    "kind=civic",
-    "size"
-   ]
-  },
-  "woolworth_building": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "footprint",
-    "kind=civic",
-    "place:historic_site",
-    "size"
-   ]
-  },
-  "charging_bull": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "place:monument",
-    "wikidata",
-    "wikipedia"
-   ]
-  },
-  "vessel": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "footprint",
-    "place:historic_site",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 5
   },
-  "whitney_museum_of_american_art": {
-   "score": null,
+  "madison_square_garden": {
+   "score": 21.2,
    "pinned": true,
    "signals": [
     "footprint",
-    "kind=museum",
-    "place:museum",
-    "size"
-   ]
+    "kind=civic",
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 58
   },
-  "intrepid_museum": {
-   "score": null,
+  "st_patrick_s_cathedral": {
+   "score": 20.7,
    "pinned": true,
    "signals": [
     "footprint",
-    "kind=museum",
-    "place:museum",
-    "size"
-   ]
+    "kind=church",
+    "names in several languages",
+    "place:christian_place_of_worship",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 41
   },
-  "carnegie_hall": {
-   "score": null,
+  "trinity_church": {
+   "score": 19.3,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "kind=church",
+    "names in several languages",
+    "place:christian_place_of_worship",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 30
+  },
+  "new_york_stock_exchange": {
+   "score": 11.8,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 5
+  },
+  "woolworth_building": {
+   "score": 23.0,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "place:historic_site",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 44
+  },
+  "charging_bull": {
+   "score": 16.3,
+   "pinned": true,
+   "signals": [
+    "place:monument",
+    "sitelinks",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 25
+  },
+  "vessel": {
+   "score": 17.1,
    "pinned": true,
    "signals": [
     "footprint",
     "place:historic_site",
-    "place:theatre_venue",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 18
+  },
+  "whitney_museum_of_american_art": {
+   "score": 22.7,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "kind=museum",
+    "names in several languages",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 30
+  },
+  "intrepid_museum": {
+   "score": 17.9,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "kind=museum",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 13
+  },
+  "carnegie_hall": {
+   "score": 18.0,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "mundane",
+    "place:historic_site",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 48
   },
   "radio_city_music_hall": {
-   "score": null,
+   "score": 17.8,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
     "place:theatre_venue",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 30
   },
   "manhattan_bridge": {
-   "score": null,
+   "score": 11.5,
    "pinned": true,
    "signals": [
+    "footprint",
+    "place:historic_site",
+    "place:monument",
+    "size",
+    "tourism=attraction",
     "wikidata",
     "wikipedia"
    ]
   },
   "little_island": {
-   "score": null,
+   "score": 17.4,
    "pinned": true,
    "signals": [
     "footprint",
     "large park",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 13
   },
-  "union_square_44_union_square": {
-   "score": null,
+  "union_square_park": {
+   "score": 15.4,
    "pinned": true,
    "signals": [
     "footprint",
-    "place:museum",
-    "size"
-   ]
+    "large park",
+    "place:christian_place_of_worship",
+    "place:historic_site",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 5
   },
   "federal_hall_national_memorial": {
-   "score": null,
+   "score": 18.5,
    "pinned": true,
    "signals": [
     "footprint",
     "place:monument",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 29
   },
   "stonewall_inn_state_historic_site": {
-   "score": null,
+   "score": 15.1,
    "pinned": true,
    "signals": [
     "footprint",
-    "place:monument",
-    "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 32
   },
   "macy_s": {
-   "score": null,
+   "score": 13.2,
    "pinned": true,
    "signals": [
     "footprint",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 3
   },
   "hudson_yards": {
-   "score": null,
+   "score": 3.0,
    "pinned": true,
    "signals": [
     "footprint",
+    "mundane",
     "place:historic_site",
     "size"
    ]
   },
   "central_park_zoo": {
-   "score": null,
+   "score": 18.4,
    "pinned": true,
    "signals": [
     "footprint",
     "place:historic_site",
     "place:museum",
     "place:theatre_venue",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 22
   },
   "central_park_tower": {
-   "score": null,
+   "score": 16.6,
    "pinned": true,
    "signals": [
     "footprint",
+    "mundane",
     "place:art_gallery",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 28
   },
   "battery_maritime_building": {
-   "score": null,
+   "score": 11.9,
    "pinned": true,
    "signals": [
     "footprint",
+    "mundane",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 5
   },
   "summit_one_vanderbilt": {
-   "score": null,
+   "score": 0.0,
    "pinned": true,
-   "signals": [
-    "footprint",
-    "place:historic_site",
-    "size"
-   ]
+   "signals": []
   },
   "african_burial_ground_national_monument": {
-   "score": null,
+   "score": 16.1,
    "pinned": true,
    "signals": [
     "footprint",
     "historic=memorial",
     "place:monument",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 11
   },
   "fdr_four_freedoms_state_park": {
-   "score": null,
+   "score": 16.6,
    "pinned": true,
    "signals": [
     "footprint",
     "large park",
     "place:historic_site",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 8
   },
   "domino_park": {
-   "score": null,
+   "score": 14.8,
    "pinned": true,
    "signals": [
     "footprint",
     "large park",
     "place:historic_site",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 4
   },
   "pier_40": {
-   "score": null,
+   "score": 9.1,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "mundane",
     "place:historic_site",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 1
   },
   "3_world_trade_center": {
-   "score": null,
+   "score": 18.7,
    "pinned": true,
    "signals": [
     "footprint",
+    "mundane",
+    "names in several languages",
     "place:historic_site",
     "place:museum",
-    "size"
-   ]
-  },
-  "axa_equitable_center": {
-   "score": 8.5,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "place:historic_site",
-    "place:museum",
-    "size"
-   ]
-  },
-  "bridgeview_dumbo": {
-   "score": 8.5,
-   "pinned": false,
-   "signals": [
-    "footprint",
+    "sitelinks",
     "size",
-    "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 34
   },
-  "dry_dock_1": {
-   "score": 8.5,
+  "chrysler_building": {
+   "score": 18.0,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "mundane",
+    "place:historic_site",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 73
+  },
+  "new_york_public_library": {
+   "score": 22.2,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 58
+  },
+  "museum_of_modern_art": {
+   "score": 25.6,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 66
+  },
+  "new_york_city_hall": {
+   "score": 17.5,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 27
+  },
+  "madison_square_and_madison_square_park": {
+   "score": 20.3,
    "pinned": false,
    "signals": [
     "footprint",
-    "heritage",
-    "historic=naval",
+    "large park",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 30
   },
-  "helen_and_martin_kimmel_center_for_unive": {
-   "score": 8.5,
+  "washington_square_park": {
+   "score": 20.0,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "large park",
+    "place:art_gallery",
+    "place:monument",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 27
+  },
+  "uss_intrepid": {
+   "score": 19.4,
    "pinned": false,
    "signals": [
     "footprint",
     "kind=civic",
-    "place:christian_place_of_worship",
-    "place:theatre_venue",
+    "place:museum",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 26
   },
-  "helmsley_building": {
-   "score": 8.5,
+  "one57": {
+   "score": 18.7,
    "pinned": false,
    "signals": [
     "footprint",
     "place:historic_site",
-    "place:monument",
-    "size"
-   ]
-  },
-  "elizabeth_street_garden": {
-   "score": 8.4,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "place:historic_site",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 26
   }
  },
- "landmark_candidates": 1671,
+ "landmark_candidates": 1714,
  "landmark_pins_not_found": [],
  "quality": {
   "heights_measured": 0.9865,
@@ -595,11 +774,27 @@
    "OpenStreetMap": 29122,
    "Microsoft ML Buildings": 117
   },
-  "landmarks_pinned": 38,
-  "landmarks_auto": 6
+  "landmarks_pinned": 42,
+  "landmarks_auto": 4
  },
- "elapsed_s": 4.6,
+ "landmark_enrichment": {
+  "wikipedia_articles": 3659,
+  "wikipedia_matched": {
+   "not a place": 1534,
+   "name": 560,
+   "id": 145,
+   "inside": 104,
+   "new": 336,
+   "gone": 2,
+   "names_not_checked": 0,
+   "title": 8
+  },
+  "osm_tagged_elements": 0,
+  "osm_only_candidates": 0,
+  "wikidata_items_counted": 0
+ },
+ "elapsed_s": 5.4,
  "validator": "pass",
- "bytes_gzip": 679190,
- "build": "2026-12-16.0-p1"
+ "bytes_gzip": 679805,
+ "build": "2026-12-16.0-p2"
 }

@@ -5,7 +5,7 @@ local_lang = "fr"
 country = "FR"
 continent = "EU"
 tier = "reviewed"
-issues = ["Not found: Place des Vosges, Moulin Rouge.", "No hills detected, although Montmartre is in the extent. The terrain grid carries it."]
+issues = ["No hills detected, although Montmartre is in the extent. The terrain grid carries it."]
 tags = ["capital", "river", "metro"]
 
 [extents.centre]
@@ -14,7 +14,7 @@ origin = [48.853, 2.3499]                # lat, lon of local (0,0): Notre-Dame
 origin_name = "Notre-Dame"
 
 [landmarks]
-limit = 50
+limit = 55
 pin = [
   "Eiffel Tower",
   "Cathedral of Notre Dame=Notre-Dame Cathedral",
@@ -32,7 +32,7 @@ pin = [
   "Église de la Madeleine=La Madeleine",
   "Tuileries Garden",
   "Luxembourg Palace",
-  "Jardin du Luxembourg",
+  "Jardin du Luxembourg=Luxembourg Garden",
   "Grand Palais",
   "Petit Palais",
   "Colonne Vendôme=Vendôme Column",
@@ -65,5 +65,7 @@ pin = [
   "Église du Val-de-Grâce=Val-de-Grâce",
   "Porte Saint-Denis",
   "Trocadéro Gardens",
+  "Place des Vosges",
+  "Moulin Rouge",
 ]
 drop = ["Square Louis-XIII"]

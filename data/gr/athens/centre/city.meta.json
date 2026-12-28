@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T23:00:15Z",
+ "generated_at": "2026-12-28T03:12:12Z",
  "bbox_deg": [
   23.702,
   37.952,
@@ -31,7 +31,7 @@
   "trees": 16475,
   "hills": 3472,
   "terrain": 103698,
-  "landmarks": 11724
+  "landmarks": 11502
  },
  "counts": {
   "proj": 4,
@@ -131,456 +131,589 @@
   "philopappos_hill": "name from OSM natural=peak 63 m away (OSM ele=147, DEM=136)"
  },
  "landmarks": {
-  "ancient_agora_of_athens": {
-   "score": 16.5,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "historic=archaeological_site",
-    "place:historic_site",
-    "place:museum",
-    "size",
-    "tourism=attraction",
-    "wikidata",
-    "wikipedia"
-   ]
-  },
-  "panathenaic_stadium": {
-   "score": 15.0,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "historic=archaeological_site",
-    "place:historic_site",
-    "size",
-    "stadium",
-    "tourism=attraction",
-    "wikidata",
-    "wikipedia"
-   ]
-  },
-  "museum_of_traditional_pottery": {
-   "score": 14.5,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "historic=archaeological_site",
-    "kind=museum",
-    "large park",
-    "place:museum",
-    "size",
-    "tourism=attraction",
-    "wikidata"
-   ]
-  },
-  "syntagma_square": {
-   "score": 13.0,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "place:museum",
-    "plaza",
-    "size",
-    "tourism=attraction",
-    "wikidata",
-    "wikipedia"
-   ]
-  },
-  "agios_charalampos_pedio_areos": {
-   "score": 11.0,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "kind=church",
-    "large park",
-    "place:monument",
-    "size",
-    "wikidata",
-    "wikipedia"
-   ]
-  },
-  "stadium_square": {
-   "score": 11.0,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "place:monument",
-    "place:museum",
-    "place:stadium_arena",
-    "plaza",
-    "size"
-   ]
-  },
-  "eleftherios_venizelos_museum": {
-   "score": 10.0,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "kind=museum",
-    "large park",
-    "place:museum",
-    "size",
-    "wikidata"
-   ]
-  },
-  "areopagus": {
-   "score": 10.0,
-   "pinned": false,
-   "signals": [
-    "historic=yes",
-    "place:historic_site",
-    "place:monument",
-    "wikidata",
-    "wikipedia"
-   ]
-  },
-  "kerameikos_archaeological_museum": {
-   "score": 9.3,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "kind=museum",
-    "place:historic_site",
-    "place:museum",
-    "size"
-   ]
-  },
-  "metropolitan_cathedral_of_athens": {
-   "score": 9.0,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "kind=church",
-    "place:christian_place_of_worship",
-    "place:historic_site",
-    "plaza",
-    "size"
-   ]
-  },
-  "apostolos_nikolaidis_stadium": {
-   "score": 8.5,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "place:stadium_arena",
-    "size",
-    "stadium",
-    "wikidata",
-    "wikipedia"
-   ]
-  },
-  "charilaos_trikoupis": {
-   "score": 8.0,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "historic=memorial",
-    "place:monument",
-    "size",
-    "wikidata",
-    "wikipedia"
-   ]
-  },
-  "madrasah_gate": {
-   "score": 7.9,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "historic=ruins",
-    "place:monument",
-    "size",
-    "wikidata"
-   ]
-  },
-  "arch_of_hadrian": {
-   "score": 7.5,
+  "parthenon": {
+   "score": 29.0,
    "pinned": false,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:historic_site",
-    "place:monument",
-    "size"
-   ]
-  },
-  "acropolis_museum": {
-   "score": 7.5,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "kind=museum",
-    "place:museum",
-    "size"
-   ]
-  },
-  "benaki_museum_pireos_st_annexe": {
-   "score": 7.5,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "kind=museum",
-    "place:museum",
-    "size"
-   ]
-  },
-  "klafthmonos_square": {
-   "score": 7.5,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "plaza",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 135
   },
   "national_archaeological_museum": {
-   "score": 7.5,
+   "score": 27.2,
    "pinned": false,
    "signals": [
     "footprint",
     "kind=museum",
+    "names in several languages",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 41
   },
-  "national_museum_of_contemporary_art": {
-   "score": 7.5,
+  "acropolis_museum": {
+   "score": 26.9,
    "pinned": false,
    "signals": [
     "footprint",
     "kind=museum",
+    "names in several languages",
     "place:museum",
-    "size"
-   ]
-  },
-  "parko_ellinon_logotechnon": {
-   "score": 7.5,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "plaza",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 37
   },
-  "plateia_karaiskaki": {
-   "score": 7.5,
+  "panathenaic_stadium": {
+   "score": 26.6,
    "pinned": false,
    "signals": [
     "footprint",
-    "plaza",
-    "size",
-    "wikidata",
-    "wikipedia"
-   ]
-  },
-  "plateia_kotzia": {
-   "score": 7.5,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "plaza",
-    "size",
-    "wikidata",
-    "wikipedia"
-   ]
-  },
-  "tomb_of_unknown_soldier": {
-   "score": 7.5,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "kind=civic",
-    "place:monument",
-    "plaza",
-    "size"
-   ]
-  },
-  "agios_charalampos_ilision": {
-   "score": 7.0,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "kind=church",
-    "large park",
-    "place:christian_place_of_worship",
-    "size",
-    "wikidata"
-   ]
-  },
-  "evangelistria": {
-   "score": 7.0,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "kind=church",
-    "size",
-    "wikidata",
-    "wikipedia"
-   ]
-  },
-  "kleisto_gymnastirio_strefi": {
-   "score": 7.0,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "place:stadium_arena",
-    "size",
-    "wikidata",
-    "wikipedia"
-   ]
-  },
-  "national_garden": {
-   "score": 7.0,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "large park",
-    "size",
-    "wikidata",
-    "wikipedia"
-   ]
-  },
-  "philopappos_monument": {
-   "score": 7.0,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "kind=civic",
-    "large park",
-    "place:monument",
-    "size"
-   ]
-  },
-  "omonoia_square": {
-   "score": 7.0,
-   "pinned": false,
-   "signals": [
-    "footprint",
+    "historic=archaeological_site",
     "place:historic_site",
+    "sitelinks",
     "size",
-    "wikidata"
-   ]
+    "stadium",
+    "tourism=attraction",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 46
+  },
+  "odeon_of_herodes_atticus": {
+   "score": 25.1,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "place:monument",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 33
+  },
+  "ancient_agora_of_athens": {
+   "score": 24.2,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "historic=archaeological_site",
+    "place:historic_site",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "tourism=attraction",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 35
+  },
+  "temple_of_hephaestus": {
+   "score": 24.2,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "place:monument",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 37
+  },
+  "benaki_museum": {
+   "score": 23.9,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=museum",
+    "names in several languages",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 27
+  },
+  "tower_of_the_winds": {
+   "score": 23.8,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "place:historic_site",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 35
+  },
+  "syntagma_square": {
+   "score": 23.7,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "place:museum",
+    "plaza",
+    "sitelinks",
+    "size",
+    "tourism=attraction",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 34
+  },
+  "kerameikos_archaeological_museum": {
+   "score": 23.2,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=museum",
+    "names in several languages",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 15
   },
   "old_acropolis_museum": {
-   "score": 6.6,
+   "score": 23.1,
    "pinned": false,
    "signals": [
     "city_wall",
     "footprint",
     "historic=citywalls",
     "kind=museum",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 16
   },
-  "pantheon": {
-   "score": 6.6,
+  "national_historical_museum": {
+   "score": 22.9,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=museum",
+    "names in several languages",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 19
+  },
+  "goulandris_museum_of_cycladic_art": {
+   "score": 22.6,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=museum",
+    "names in several languages",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 21
+  },
+  "arch_of_hadrian": {
+   "score": 22.2,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "place:historic_site",
+    "place:monument",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 20
+  },
+  "erechtheion": {
+   "score": 22.0,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 49
+  },
+  "tomb_of_the_unknown_soldier": {
+   "score": 21.7,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "place:monument",
+    "plaza",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 7
+  },
+  "national_gallery": {
+   "score": 21.5,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=museum",
+    "names in several languages",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 19
+  },
+  "temple_of_athena_nike": {
+   "score": 21.3,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 42
+  },
+  "stoa_of_attalos": {
+   "score": 21.1,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "names in several languages",
+    "place:historic_site",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 27
+  },
+  "philopappos_monument": {
+   "score": 21.0,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "place:monument",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 22
+  },
+  "national_museum_of_contemporary_art": {
+   "score": 20.9,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=museum",
+    "names in several languages",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 9
+  },
+  "metropolitan_cathedral_of_athens": {
+   "score": 20.4,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=church",
+    "names in several languages",
+    "place:christian_place_of_worship",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 26
+  },
+  "choragic_monument_of_lysicrates": {
+   "score": 20.3,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "place:monument",
+    "sitelinks",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 25
+  },
+  "archaeological_site_of_kerameikos": {
+   "score": 19.9,
    "pinned": false,
    "signals": [
     "footprint",
     "historic=archaeological_site",
+    "large park",
+    "place:christian_place_of_worship",
+    "place:historic_site",
+    "sitelinks",
+    "size",
+    "tourism=attraction",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 5
+  },
+  "tzistarakis_mosque": {
+   "score": 19.7,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=church",
+    "names in several languages",
+    "place:museum",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 20
   },
-  "national_gallery_alexandros_soutsos_muse": {
-   "score": 6.5,
+  "areopagus": {
+   "score": 19.1,
    "pinned": false,
    "signals": [
-    "footprint",
-    "kind=museum",
-    "place:museum",
-    "size"
-   ]
-  },
-  "davaki_square": {
-   "score": 6.5,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "large park",
+    "historic=yes",
     "place:historic_site",
-    "size"
-   ]
+    "place:monument",
+    "sitelinks",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 55
   },
-  "french_institute": {
-   "score": 6.5,
+  "national_library_of_greece": {
+   "score": 18.7,
    "pinned": false,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 39
   },
-  "kalithea_municipal_stadium_grigoris_labr": {
-   "score": 6.5,
+  "theatre_of_dionysus": {
+   "score": 18.7,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "place:historic_site",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 33
+  },
+  "athens_concert_hall": {
+   "score": 18.4,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 22
+  },
+  "church_of_the_holy_apostles": {
+   "score": 18.4,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=church",
+    "names in several languages",
+    "place:christian_place_of_worship",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 18
+  },
+  "omonoia_square": {
+   "score": 18.2,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "place:historic_site",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 21
+  },
+  "leoforos_alexandras_stadium": {
+   "score": 17.8,
    "pinned": false,
    "signals": [
     "footprint",
     "place:stadium_arena",
+    "sitelinks",
     "size",
     "stadium",
-    "wikidata"
-   ]
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 21
   },
-  "kipos_vyzantinou_mouseiou": {
-   "score": 6.5,
+  "zappeion": {
+   "score": 17.6,
    "pinned": false,
    "signals": [
     "footprint",
     "large park",
-    "place:museum",
-    "size"
-   ]
-  },
-  "lofos_ippeiou_kolonou": {
-   "score": 6.5,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "large park",
-    "place:historic_site",
-    "size"
-   ]
-  },
-  "main_auditorium_and_laboratories_of_haro": {
-   "score": 6.5,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "kind=civic",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 33
   },
-  "archaiologiko_parko_tis_akadimias_platon": {
-   "score": 6.5,
+  "temple_of_olympian_zeus": {
+   "score": 17.6,
+   "pinned": false,
+   "signals": [
+    "place:historic_site",
+    "place:monument",
+    "sitelinks",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 39
+  },
+  "athens_war_museum": {
+   "score": 17.5,
    "pinned": false,
    "signals": [
     "footprint",
-    "large park",
-    "place:historic_site",
-    "size"
-   ]
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 19
   },
-  "museum_of_the_bank_of_greece": {
-   "score": 6.5,
+  "church_of_panagia_kapnikarea": {
+   "score": 17.3,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=church",
+    "names in several languages",
+    "place:christian_place_of_worship",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 17
+  },
+  "acropolis_of_athens": {
+   "score": 17.1,
+   "pinned": false,
+   "signals": [
+    "sitelinks",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 93
+  },
+  "jewish_museum_of_greece": {
+   "score": 17.1,
    "pinned": false,
    "signals": [
     "footprint",
     "kind=museum",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 11
+  },
+  "athens_university_museum": {
+   "score": 17.0,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=museum",
+    "names in several languages",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 6
   }
  },
- "landmark_candidates": 299,
+ "landmark_candidates": 314,
  "landmark_pins_not_found": [],
  "quality": {
   "heights_measured": 0.0266,
@@ -595,7 +728,22 @@
   "landmarks_pinned": 37,
   "landmarks_auto": 0
  },
- "elapsed_s": 8.1,
+ "landmark_enrichment": {
+  "wikipedia_articles": 306,
+  "wikipedia_matched": {
+   "name": 75,
+   "new": 51,
+   "id": 23,
+   "not a place": 77,
+   "inside": 11,
+   "names_not_checked": 0,
+   "title": 6
+  },
+  "osm_tagged_elements": 0,
+  "osm_only_candidates": 0,
+  "wikidata_items_counted": 0
+ },
+ "elapsed_s": 6.8,
  "overlay": {
   "file": "overlay.json",
   "layers": [
@@ -607,5 +755,5 @@
  },
  "validator": "pass",
  "bytes_gzip": 909758,
- "build": "2026-12-16.0-p1"
+ "build": "2026-12-16.0-p2"
 }

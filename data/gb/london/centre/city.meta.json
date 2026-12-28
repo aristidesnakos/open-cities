@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:58:23Z",
+ "generated_at": "2026-12-28T03:12:02Z",
  "bbox_deg": [
   -0.165,
   51.49,
@@ -8,7 +8,7 @@
  ],
  "extent_km2": 29.36,
  "land_km2": 29.36,
- "bytes": 2449217,
+ "bytes": 2452307,
  "bytes_per_key": {
   "schema": 15,
   "name": 11,
@@ -31,7 +31,7 @@
   "trees": 262482,
   "hills": 2,
   "terrain": 90332,
-  "landmarks": 19870
+  "landmarks": 22960
  },
  "counts": {
   "proj": 4,
@@ -50,7 +50,7 @@
   "trees": 22067,
   "hills": 0,
   "terrain": 7,
-  "landmarks": 50
+  "landmarks": 53
  },
  "building_stats": {
   "kinds": {
@@ -177,164 +177,214 @@
  "hills": {},
  "landmarks": {
   "st_paul_s_cathedral": {
-   "score": null,
+   "score": 27.9,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
+    "names in several languages",
     "place:christian_place_of_worship",
     "place:historic_site",
     "place:monument",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 72
   },
   "buckingham_palace": {
-   "score": null,
+   "score": 25.1,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "large park",
-    "place:historic_site",
-    "place:monument",
+    "names in several languages",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 93
   },
   "westminster_abbey": {
-   "score": null,
+   "score": 26.4,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
+    "names in several languages",
     "place:christian_place_of_worship",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 86
   },
   "palace_of_westminster": {
-   "score": null,
+   "score": 24.8,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 84
   },
   "big_ben_elizabeth_tower": {
-   "score": null,
+   "score": 22.5,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 87
   },
   "tower_bridge": {
-   "score": null,
+   "score": 2.5,
    "pinned": true,
    "signals": [
     "footprint",
     "historic=yes",
     "kind=civic",
-    "place:historic_site",
     "size"
    ]
   },
   "tower_of_london_white_tower": {
-   "score": null,
+   "score": 26.5,
    "pinned": true,
    "signals": [
     "footprint",
+    "names in several languages",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 86
   },
   "london_eye": {
-   "score": null,
+   "score": 14.4,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 5
   },
   "trafalgar_square": {
-   "score": null,
+   "score": 22.9,
    "pinned": true,
    "signals": [
     "footprint",
     "plaza",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 72
   },
   "nelson_s_column": {
-   "score": null,
+   "score": 25.7,
    "pinned": true,
    "signals": [
     "footprint",
     "historic=monument",
+    "names in several languages",
     "place:monument",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 38
   },
   "british_museum": {
-   "score": null,
+   "score": 27.1,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=museum",
-    "place:museum",
-    "size"
-   ]
-  },
-  "the_shard": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "footprint",
-    "place:historic_site",
+    "names in several languages",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 107
+  },
+  "the_shard": {
+   "score": 20.8,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "mundane",
+    "names in several languages",
+    "place:historic_site",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 60
   },
   "tate_modern": {
-   "score": null,
+   "score": 25.3,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:art_gallery",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 59
   },
   "piccadilly_circus": {
-   "score": null,
+   "score": 23.5,
    "pinned": true,
    "signals": [
     "footprint",
     "place:historic_site",
+    "sitelinks",
     "size",
     "tourism=attraction",
-    "wikidata"
-   ]
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 53
   },
   "national_gallery": {
-   "score": null,
+   "score": 3.0,
    "pinned": true,
    "signals": [
     "place:museum"
    ]
   },
   "westminster_bridge": {
-   "score": null,
+   "score": 8.5,
    "pinned": true,
    "signals": [
     "footprint",
@@ -345,179 +395,249 @@
    ]
   },
   "shakespeare_s_globe": {
-   "score": null,
+   "score": 17.5,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:theatre_venue",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 14
   },
   "bt_tower": {
-   "score": null,
+   "score": 20.2,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
     "place:historic_site",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 24
   },
   "30_st_mary_axe_the_gherkin": {
-   "score": null,
+   "score": 22.4,
    "pinned": true,
    "signals": [
     "footprint",
+    "names in several languages",
     "place:christian_place_of_worship",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 48
   },
   "horse_guards": {
-   "score": null,
+   "score": 11.9,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "sitelinks",
     "size",
-    "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 5
   },
   "somerset_house": {
-   "score": null,
+   "score": 20.1,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 33
   },
   "royal_opera_house": {
-   "score": null,
+   "score": 23.1,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:theatre_venue",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 55
   },
   "westminster_cathedral": {
-   "score": null,
+   "score": 26.0,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
+    "names in several languages",
     "place:christian_place_of_worship",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 45
   },
   "millennium_bridge": {
-   "score": null,
+   "score": 16.8,
    "pinned": true,
    "signals": [
     "footprint",
+    "sitelinks",
     "size",
-    "wikidata"
-   ]
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 47
   },
   "leadenhall_market": {
-   "score": null,
+   "score": 19.8,
    "pinned": true,
    "signals": [
     "footprint",
+    "names in several languages",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 21
   },
   "the_monument_to_the_great_fire_of_london": {
-   "score": null,
+   "score": 20.9,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:monument",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 26
   },
   "marble_arch": {
-   "score": null,
+   "score": 17.2,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 34
   },
   "imperial_war_museum_london": {
-   "score": null,
+   "score": 16.4,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=museum",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 5
   },
   "covent_garden_market": {
-   "score": null,
+   "score": 9.8,
    "pinned": true,
    "signals": [
     "footprint",
+    "mundane",
+    "names in several languages",
     "place:christian_place_of_worship",
+    "sitelinks",
     "size",
-    "wikidata"
-   ]
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 2
   },
   "southwark_cathedral": {
-   "score": null,
+   "score": 19.8,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
+    "names in several languages",
     "place:christian_place_of_worship",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 30
   },
   "royal_courts_of_justice": {
-   "score": null,
+   "score": 22.3,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 18
   },
   "bank_of_england": {
-   "score": null,
+   "score": 7.0,
    "pinned": true,
    "signals": [
     "footprint",
+    "mundane",
+    "names in several languages",
     "place:museum",
     "size"
    ]
   },
   "guildhall": {
-   "score": null,
+   "score": 18.5,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
+    "sitelinks",
     "size",
-    "wikidata"
-   ]
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 22
   },
   "10_downing_street": {
-   "score": null,
+   "score": 2.1,
    "pinned": true,
    "signals": [
     "footprint",
@@ -526,170 +646,266 @@
    ]
   },
   "wellington_arch": {
-   "score": null,
+   "score": 19.8,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:monument",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 24
   },
   "20_fenchurch_street_walkie_talkie": {
-   "score": null,
+   "score": 3.0,
    "pinned": true,
    "signals": [
     "place:historic_site"
    ]
   },
   "barbican_centre": {
-   "score": null,
+   "score": 17.2,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 35
   },
   "national_theatre": {
-   "score": null,
+   "score": 19.6,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:theatre_venue",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 33
   },
   "royal_festival_hall": {
-   "score": null,
+   "score": 14.6,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 14
   },
   "old_bailey": {
-   "score": null,
+   "score": 15.9,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 22
   },
   "temple_church": {
-   "score": null,
+   "score": 17.1,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
     "place:christian_place_of_worship",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 28
   },
   "harrods": {
-   "score": null,
+   "score": 18.1,
    "pinned": true,
    "signals": [
     "footprint",
+    "mundane",
     "place:monument",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 46
   },
   "british_library": {
-   "score": null,
+   "score": 26.0,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 76
+  },
+  "st_pancras_international": {
+   "score": 5.0,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
     "size"
    ]
   },
   "hms_belfast": {
-   "score": null,
+   "score": 16.9,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 5
   },
   "royal_exchange": {
-   "score": null,
+   "score": 18.2,
    "pinned": true,
    "signals": [
     "footprint",
+    "names in several languages",
     "place:christian_place_of_worship",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 24
   },
   "mansion_house": {
-   "score": null,
+   "score": 18.4,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 22
   },
   "london_bridge": {
-   "score": null,
+   "score": 24.6,
    "pinned": true,
    "signals": [
     "footprint",
     "place:historic_site",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 77
   },
-  "st_bartholomew_the_less": {
-   "score": 11.0,
-   "pinned": false,
+  "green_park": {
+   "score": 21.1,
+   "pinned": true,
    "signals": [
     "footprint",
-    "kind=church",
-    "place:christian_place_of_worship",
-    "place:museum",
+    "heritage",
+    "historic=park",
+    "large park",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 39
+  },
+  "borough_market": {
+   "score": 6.0,
+   "pinned": true,
+   "signals": [
+    "footprint",
     "size",
     "wikidata",
     "wikipedia"
    ]
   },
-  "eaton_square": {
-   "score": 10.5,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "place:historic_site",
-    "plaza",
-    "size",
-    "wikidata",
-    "wikipedia"
-   ]
-  },
-  "green_park_station": {
-   "score": 10.5,
+  "hyde_park": {
+   "score": 27.9,
    "pinned": false,
    "signals": [
     "footprint",
     "heritage",
     "historic=park",
-    "kind=civic",
     "large park",
+    "place:monument",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "tourism=attraction",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 61
+  },
+  "st_james_s_palace": {
+   "score": 23.8,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "place:historic_site",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 50
+  },
+  "tate_britain": {
+   "score": 22.2,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=civic",
+    "names in several languages",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 35
   }
  },
- "landmark_candidates": 1031,
+ "landmark_candidates": 1501,
  "landmark_pins_not_found": [],
  "quality": {
   "heights_measured": 0.1192,
@@ -701,11 +917,26 @@
    "OpenStreetMap": 31495,
    "Microsoft ML Buildings": 328
   },
-  "landmarks_pinned": 47,
+  "landmarks_pinned": 50,
   "landmarks_auto": 3
  },
- "elapsed_s": 6.4,
+ "landmark_enrichment": {
+  "wikipedia_articles": 4061,
+  "wikipedia_matched": {
+   "name": 866,
+   "not a place": 1540,
+   "inside": 94,
+   "id": 201,
+   "new": 371,
+   "names_not_checked": 0,
+   "title": 11
+  },
+  "osm_tagged_elements": 0,
+  "osm_only_candidates": 0,
+  "wikidata_items_counted": 0
+ },
+ "elapsed_s": 80.0,
  "validator": "pass",
- "bytes_gzip": 806639,
- "build": "2026-12-16.0-p1"
+ "bytes_gzip": 807818,
+ "build": "2026-12-16.0-p2"
 }

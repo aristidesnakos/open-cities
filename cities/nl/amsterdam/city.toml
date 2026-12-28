@@ -5,7 +5,7 @@ local_lang = "nl"
 country = "NL"
 continent = "EU"
 tier = "reviewed"
-issues = ["Not found: Nieuwe Kerk, Begijnhof, Carré.", "Canals are in the water layer."]
+issues = ["No landmark entry: Nieuwe Kerk, Begijnhof.", "Canals are in the water layer."]
 tags = ["capital", "canals", "flat", "port"]
 
 [extents.centre]
@@ -14,7 +14,7 @@ origin = [52.3731, 4.8926]                # lat, lon of local (0,0): Dam Square
 origin_name = "Dam Square"
 
 [landmarks]
-limit = 44
+limit = 48
 pin = [
   "Royal Palace",
   "Dam Square",
@@ -35,19 +35,19 @@ pin = [
   "Zuiderkerk",
   "Waag",
   "Munttoren",
-  "NEMO",
+  "NEMO=NEMO Science Museum",
   "Het Scheepvaartmuseum=Maritime Museum (Het Scheepvaartmuseum)",
-  "Vondelpark Open Air Theater=Vondelpark (Open Air Theatre)",
-  "Rembrandthuis",
+  "Vondelpark",
+  "Rembrandthuis=Rembrandt House Museum",
   "Montelbaanstoren",
-  "Eye Film",
+  "Eye Film=Eye Filmmuseum",
   "A'DAM",
   "Jewish Museum",
   "Portuge",
   "De Gooyer=De Gooyer Windmill",
   "The Shipping House=Scheepvaarthuis",
-  "oude hoofdgebouw Artis=Artis Zoo",
-  "Nieuwmarkt",
+  "Artis=Artis Zoo",
+  "Nieuwmarkt=Nieuwmarkt",
   "Noorderkerk",
   "Schreierstoren",
   "Beurs van Berlage",
@@ -58,5 +58,7 @@ pin = [
   "Haarlemmerpoort",
   "Royal Tropical Institute",
   "Waterlooplein",
+  "Royal Theater Carré",
+  "National Monument",
 ]
 drop = ["Singelgrachtbrug", "Oosterparkkerk"]

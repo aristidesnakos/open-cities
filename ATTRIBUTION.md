@@ -19,6 +19,7 @@ sentence is a request from this project.
 | [Overture Maps Foundation](https://docs.overturemaps.org/attribution), release 2026-12-16.0 | Packaging of all vector layers; `places` for landmark signals | ODbL 1.0 for buildings, transportation, base, divisions; CDLA-Permissive-2.0 for places |
 | Machine-traced building footprints redistributed by Overture (Microsoft ML Buildings, Google Open Buildings and others) | Footprints where OpenStreetMap has gaps | As stated by Overture per record. The labels found in each city are listed in its `city.meta.json` under `quality.footprint_sources` |
 | [Copernicus DEM GLO-30](https://registry.opendata.aws/copernicus-dem/) | Terrain grid, landmark elevations, hills | Copernicus DEM licence: free use and redistribution of derived products with the notice above |
+| [Wikipedia](https://en.wikipedia.org/) (English) and Wikidata | Which places are well known (number of language editions), article titles used as landmark names, Wikidata ids. No article text is included | Wikipedia CC BY-SA 4.0; Wikidata CC0 |
 | three.js (`viewer/vendor/`) | Viewer page only | MIT |
 
 ## What is this project's own work

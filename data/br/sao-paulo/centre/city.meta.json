@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:57:49Z",
+ "generated_at": "2026-12-28T03:01:02Z",
  "bbox_deg": [
   -46.67,
   -23.575,
@@ -8,7 +8,7 @@
  ],
  "extent_km2": 27.98,
  "land_km2": 27.98,
- "bytes": 2927821,
+ "bytes": 2929250,
  "bytes_per_key": {
   "schema": 15,
   "name": 14,
@@ -31,7 +31,7 @@
   "trees": 5972,
   "hills": 2,
   "terrain": 127178,
-  "landmarks": 12106
+  "landmarks": 13537
  },
  "counts": {
   "proj": 4,
@@ -50,7 +50,7 @@
   "trees": 485,
   "hills": 0,
   "terrain": 7,
-  "landmarks": 40
+  "landmarks": 44
  },
  "building_stats": {
   "kinds": {
@@ -101,261 +101,347 @@
  "hills": {},
  "landmarks": {
   "masp_s_o_paulo_museum_of_art": {
-   "score": null,
+   "score": 21.6,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=museum",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 63
   },
   "pra_a_da_s": {
-   "score": null,
+   "score": 16.7,
    "pinned": true,
    "signals": [
     "footprint",
     "large park",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 10
   },
   "s_o_paulo_cathedral": {
-   "score": null,
+   "score": 21.7,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
+    "names in several languages",
     "place:christian_place_of_worship",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 24
   },
   "municipal_theatre_of_s_o_paulo": {
-   "score": null,
+   "score": 18.5,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 19
   },
   "copan_building": {
-   "score": null,
+   "score": 16.6,
    "pinned": true,
    "signals": [
     "footprint",
+    "mundane",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 30
   },
   "edif_cio_martinelli": {
-   "score": null,
+   "score": 16.3,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 11
   },
   "altino_arantes_building": {
-   "score": null,
+   "score": 25.0,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 49
   },
   "pateo_do_collegio": {
-   "score": null,
+   "score": 18.9,
    "pinned": true,
    "signals": [
     "footprint",
     "historic=yes",
     "place:historic_site",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 9
   },
   "mosteiro_de_s_o_bento": {
-   "score": null,
+   "score": 13.9,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 9
   },
   "pinacotheca_of_the_state_of_s_o_paulo": {
-   "score": null,
+   "score": 19.5,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 16
   },
   "municipal_market_of_s_o_paulo": {
-   "score": null,
+   "score": 12.4,
    "pinned": true,
    "signals": [
     "footprint",
-    "size"
-   ]
+    "mundane",
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 5
   },
   "luz_station": {
-   "score": null,
+   "score": 6.0,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "plaza",
     "size"
    ]
   },
   "parque_da_luz": {
-   "score": null,
+   "score": 15.3,
    "pinned": true,
    "signals": [
     "footprint",
     "large park",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 6
   },
   "vale_do_anhangaba": {
-   "score": null,
+   "score": 11.8,
    "pinned": true,
    "signals": [
     "footprint",
     "large park",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 4
   },
   "viaduto_do_ch": {
-   "score": null,
+   "score": 8.3,
    "pinned": true,
    "signals": [
+    "sitelinks",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 4
   },
   "viaduto_santa_ifig_nia": {
-   "score": null,
+   "score": 13.2,
    "pinned": true,
    "signals": [
     "historic=bridge",
     "place:christian_place_of_worship",
+    "sitelinks",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 3
   },
   "edif_cio_it_lia": {
-   "score": null,
+   "score": 3.0,
    "pinned": true,
    "signals": [
     "place:historic_site"
    ]
   },
   "pra_a_da_rep_blica_bandstand": {
-   "score": null,
+   "score": 1.0,
    "pinned": true,
    "signals": [
     "footprint",
-    "large park",
-    "size",
-    "wikidata",
-    "wikipedia"
+    "size"
    ]
   },
   "trianon_park": {
-   "score": null,
+   "score": 14.3,
    "pinned": true,
    "signals": [
     "footprint",
     "large park",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 4
   },
   "biblioteca_m_rio_de_andrade": {
-   "score": null,
+   "score": 14.3,
    "pinned": true,
    "signals": [
     "footprint",
     "historic=memorial",
     "kind=civic",
+    "sitelinks",
     "size",
-    "wikidata"
-   ]
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 11
   },
   "sala_s_o_paulo": {
-   "score": null,
+   "score": 12.7,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 7
+  },
+  "museum_of_the_portuguese_language": {
+   "score": 11.4,
+   "pinned": true,
+   "signals": [
+    "sitelinks",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 13
   },
   "pal_cio_das_ind_strias": {
-   "score": null,
+   "score": 14.3,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 4
   },
   "solar_da_marquesa_de_santos": {
-   "score": null,
+   "score": 11.8,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 2
   },
   "mirante_do_vale": {
-   "score": null,
+   "score": 21.4,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 70
   },
   "museum_of_sacred_art_of_s_o_paulo": {
-   "score": null,
+   "score": 16.8,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=museum",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 6
   },
   "pra_a_da_liberdade_jap_o": {
-   "score": null,
+   "score": 5.5,
    "pinned": true,
    "signals": [
     "footprint",
@@ -365,7 +451,7 @@
    ]
   },
   "faculdade_de_direito_do_largo_s_o_franci": {
-   "score": null,
+   "score": 3.0,
    "pinned": true,
    "signals": [
     "footprint",
@@ -374,17 +460,19 @@
    ]
   },
   "cemit_rio_da_consola_o": {
-   "score": null,
+   "score": 11.8,
    "pinned": true,
    "signals": [
     "footprint",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 6
   },
-  "parque_augusta_prefeito_bruno_covas": {
-   "score": null,
+  "parque_augusta": {
+   "score": 7.0,
    "pinned": true,
    "signals": [
     "footprint",
@@ -395,28 +483,32 @@
    ]
   },
   "casa_das_rosas": {
-   "score": null,
+   "score": 10.1,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size",
-    "wikipedia"
-   ]
-  },
-  "largo_do_arouche": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "footprint",
-    "place:historic_site",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 4
+  },
+  "largo_do_arouche": {
+   "score": 9.9,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 3
   },
   "mosteiro_da_luz": {
-   "score": null,
+   "score": 12.5,
    "pinned": true,
    "signals": [
     "footprint",
@@ -430,7 +522,7 @@
    ]
   },
   "arcos_do_j_nio": {
-   "score": null,
+   "score": 10.3,
    "pinned": true,
    "signals": [
     "footprint",
@@ -443,20 +535,22 @@
    ]
   },
   "convento_s_o_francisco": {
-   "score": null,
+   "score": 13.7,
    "pinned": true,
    "signals": [
     "footprint",
     "historic=yes",
     "place:christian_place_of_worship",
     "place:historic_site",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 4
   },
   "ims_paulista": {
-   "score": null,
+   "score": 4.8,
    "pinned": true,
    "signals": [
     "footprint",
@@ -466,60 +560,114 @@
    ]
   },
   "museu_judaico_de_s_o_paulo": {
-   "score": null,
+   "score": 13.7,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 5
   },
   "pra_a_do_patriarca": {
-   "score": null,
+   "score": 9.7,
    "pinned": true,
    "signals": [
     "footprint",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 3
   },
-  "largo_do_paissand": {
-   "score": 7.0,
-   "pinned": false,
+  "conjunto_nacional": {
+   "score": 8.9,
+   "pinned": true,
    "signals": [
     "footprint",
-    "place:theatre_venue",
+    "mundane",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 5
   },
-  "parque_da_aclima_o": {
-   "score": 7.0,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "large park",
-    "size",
-    "wikidata",
-    "wikipedia"
-   ]
-  },
-  "pra_a_franklin_roosevelt": {
-   "score": 7.0,
-   "pinned": false,
+  "s_o_paulo_cultural_center": {
+   "score": 11.2,
+   "pinned": true,
    "signals": [
     "footprint",
     "large park",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 3
+  },
+  "pacaembu_stadium": {
+   "score": 18.4,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "place:stadium_arena",
+    "sitelinks",
+    "size",
+    "stadium",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 26
+  },
+  "mesquita_brasil": {
+   "score": 15.7,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=church",
+    "place:muslim_place_of_worship",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 12
+  },
+  "bas_lica_de_nossa_senhora_do_carmo": {
+   "score": 14.9,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=church",
+    "place:christian_place_of_worship",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 9
+  },
+  "andraus_building": {
+   "score": 13.8,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "place:historic_site",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 6
   }
  },
- "landmark_candidates": 913,
+ "landmark_candidates": 780,
  "landmark_pins_not_found": [],
  "quality": {
   "heights_measured": 0.9258,
@@ -532,11 +680,26 @@
    "Google Open Buildings": 2826,
    "Microsoft ML Buildings": 160
   },
-  "landmarks_pinned": 37,
-  "landmarks_auto": 3
+  "landmarks_pinned": 40,
+  "landmarks_auto": 4
  },
- "elapsed_s": 5.0,
+ "landmark_enrichment": {
+  "wikipedia_articles": 172,
+  "wikipedia_matched": {
+   "name": 52,
+   "not a place": 28,
+   "id": 25,
+   "new": 19,
+   "inside": 3,
+   "names_not_checked": 0,
+   "title": 4
+  },
+  "osm_tagged_elements": 0,
+  "osm_only_candidates": 0,
+  "wikidata_items_counted": 0
+ },
+ "elapsed_s": 16.8,
  "validator": "pass",
- "bytes_gzip": 988853,
- "build": "2026-12-16.0-p1"
+ "bytes_gzip": 989369,
+ "build": "2026-12-16.0-p2"
 }

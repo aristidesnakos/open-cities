@@ -5,7 +5,7 @@ local_lang = "en"
 country = "GB"
 continent = "EU"
 tier = "reviewed"
-issues = ["Not found: Borough Market.", "Tower Bridge is anchored on its north tower.", "Many districts are small derived cells."]
+issues = ["Tower Bridge is anchored on its north tower.", "Many districts are small derived cells."]
 tags = ["capital", "river", "metro"]
 
 [extents.centre]
@@ -14,7 +14,7 @@ origin = [51.508, -0.1281]                # lat, lon of local (0,0): Trafalgar S
 origin_name = "Trafalgar Square"
 
 [landmarks]
-limit = 50
+limit = 53
 pin = [
   "St Paul's Cathedral",
   "Buckingham Palace",
@@ -64,5 +64,7 @@ pin = [
   "Royal Exchange",
   "Mansion House",
   "London Bridge",
+  "Green Park=Green Park",
+  "Borough Market",
 ]
 drop = ["Learning Centre", "Friary Court", "Park Office"]

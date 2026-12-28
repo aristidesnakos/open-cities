@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:58:57Z",
+ "generated_at": "2026-12-28T03:14:15Z",
  "bbox_deg": [
   4.865,
   52.35,
@@ -8,7 +8,7 @@
  ],
  "extent_km2": 19.7,
  "land_km2": 19.7,
- "bytes": 2048752,
+ "bytes": 2051182,
  "bytes_per_key": {
   "schema": 15,
   "name": 14,
@@ -31,7 +31,7 @@
   "trees": 83719,
   "hills": 2,
   "terrain": 46663,
-  "landmarks": 13781
+  "landmarks": 16211
  },
  "counts": {
   "proj": 4,
@@ -50,7 +50,7 @@
   "trees": 7161,
   "hills": 0,
   "terrain": 7,
-  "landmarks": 44
+  "landmarks": 48
  },
  "building_stats": {
   "kinds": {
@@ -109,125 +109,166 @@
  "hills": {},
  "landmarks": {
   "royal_palace": {
-   "score": null,
+   "score": 23.3,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 36
   },
   "dam_square": {
-   "score": null,
+   "score": 20.5,
    "pinned": true,
    "signals": [
     "footprint",
     "plaza",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 32
   },
   "rijksmuseum": {
-   "score": null,
+   "score": 23.7,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=museum",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 68
   },
   "van_gogh_museum": {
-   "score": null,
+   "score": 27.4,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=museum",
+    "names in several languages",
     "place:art_gallery",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 61
   },
   "anne_frank_house": {
-   "score": null,
+   "score": 17.4,
    "pinned": true,
    "signals": [
-    "place:museum"
-   ]
+    "place:museum",
+    "sitelinks",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 37
   },
   "westerkerk": {
-   "score": null,
+   "score": 26.0,
    "pinned": true,
    "signals": [
     "footprint",
     "historic=yes",
     "kind=church",
+    "names in several languages",
     "place:christian_place_of_worship",
     "place:monument",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 27
   },
   "amsterdam_centraal": {
-   "score": null,
+   "score": 10.5,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:historic_site",
     "plaza",
     "size"
    ]
   },
   "stedelijk_museum": {
-   "score": null,
+   "score": 25.6,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=museum",
+    "names in several languages",
     "place:art_gallery",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 39
   },
   "concertgebouw": {
-   "score": null,
+   "score": 18.9,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 37
   },
   "old_church": {
-   "score": null,
+   "score": 20.3,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 21
   },
   "magere_brug": {
-   "score": null,
+   "score": 21.6,
    "pinned": true,
    "signals": [
     "footprint",
     "historic=bridge",
     "place:monument",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 21
   },
   "rembrandt_square": {
-   "score": null,
+   "score": 18.3,
    "pinned": true,
    "signals": [
     "footprint",
@@ -235,331 +276,482 @@
     "historic=memorial",
     "place:art_gallery",
     "plaza",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 15
   },
   "leiden_square": {
-   "score": null,
+   "score": 18.9,
    "pinned": true,
    "signals": [
     "footprint",
     "place:theatre_venue",
     "plaza",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 13
   },
   "museum_square": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "footprint",
-    "place:museum",
-    "plaza",
-    "size",
-    "wikidata",
-    "wikipedia"
-   ]
-  },
-  "hortus_botanicus": {
-   "score": null,
+   "score": 19.4,
    "pinned": true,
    "signals": [
     "footprint",
     "large park",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 22
+  },
+  "hortus_botanicus": {
+   "score": 18.2,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "large park",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 17
   },
   "heineken_brewery": {
-   "score": null,
+   "score": 14.4,
    "pinned": true,
    "signals": [
     "footprint",
     "place:museum",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 5
   },
   "zuiderkerk": {
-   "score": null,
+   "score": 19.8,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
+    "names in several languages",
     "place:christian_place_of_worship",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 12
   },
   "waag": {
-   "score": null,
+   "score": 14.4,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 12
   },
   "mint_tower": {
-   "score": null,
+   "score": 6.0,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:monument",
     "size"
    ]
   },
   "nemo_science_museum": {
-   "score": null,
+   "score": 18.5,
    "pinned": true,
    "signals": [
-    "place:museum"
-   ]
+    "footprint",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 23
   },
   "maritime_museum_het_scheepvaartmuseum": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "place:museum"
-   ]
-  },
-  "vondelpark_open_air_theatre": {
-   "score": null,
+   "score": 16.4,
    "pinned": true,
    "signals": [
     "footprint",
-    "kind=civic",
-    "place:theatre_venue",
-    "size"
-   ]
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 16
   },
-  "museum_rembrandthuis": {
-   "score": null,
+  "vondelpark": {
+   "score": 16.4,
    "pinned": true,
    "signals": [
-    "place:museum"
-   ]
+    "place:historic_site",
+    "sitelinks",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 26
+  },
+  "rembrandt_house_museum": {
+   "score": 16.5,
+   "pinned": true,
+   "signals": [
+    "place:museum",
+    "sitelinks",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 27
   },
   "montelbaanstoren": {
-   "score": null,
+   "score": 12.5,
    "pinned": true,
    "signals": [
     "footprint",
+    "mundane",
     "place:monument",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 11
   },
   "eye_filmmuseum": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "place:museum"
-   ]
-  },
-  "a_dam_toren": {
-   "score": null,
+   "score": 16.8,
    "pinned": true,
    "signals": [
     "footprint",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 13
+  },
+  "a_dam_toren": {
+   "score": 2.2,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "mundane",
     "place:monument",
     "size"
    ]
   },
   "jewish_museum": {
-   "score": null,
+   "score": 21.2,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=museum",
+    "names in several languages",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 16
   },
   "portugese_synagoge": {
-   "score": null,
+   "score": 17.9,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
+    "names in several languages",
     "place:jewish_place_of_worship",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 18
   },
   "de_gooyer_windmill": {
-   "score": null,
+   "score": 13.4,
    "pinned": true,
    "signals": [
     "footprint",
     "place:historic_site",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 6
   },
   "scheepvaarthuis": {
-   "score": null,
+   "score": 15.3,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
     "place:monument",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 6
   },
   "artis_zoo": {
-   "score": null,
+   "score": 17.2,
    "pinned": true,
    "signals": [
     "footprint",
+    "place:art_gallery",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 29
   },
   "nieuwmarkt": {
-   "score": null,
+   "score": 15.8,
    "pinned": true,
    "signals": [
     "footprint",
-    "kind=civic",
     "plaza",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 15
   },
   "noorderkerk": {
-   "score": null,
+   "score": 14.9,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
     "place:christian_place_of_worship",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 13
   },
   "weepers_tower": {
-   "score": null,
+   "score": 13.2,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 8
   },
   "berlage_s_stock_market": {
-   "score": null,
+   "score": 16.4,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 11
   },
   "h_art_museum": {
-   "score": null,
+   "score": 3.0,
    "pinned": true,
    "signals": [
     "place:museum"
    ]
   },
   "stopera": {
-   "score": null,
+   "score": 11.9,
    "pinned": true,
    "signals": [
     "footprint",
+    "mundane",
     "place:theatre_venue",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 11
   },
   "homomonument": {
-   "score": null,
+   "score": 15.9,
    "pinned": true,
    "signals": [
-    "place:monument"
-   ]
+    "place:monument",
+    "sitelinks",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 22
   },
   "spui": {
-   "score": null,
+   "score": 17.6,
    "pinned": true,
    "signals": [
     "footprint",
     "place:art_gallery",
     "plaza",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 8
   },
   "haarlemmerpoort": {
-   "score": null,
+   "score": 4.3,
    "pinned": true,
    "signals": [
     "footprint",
     "place:historic_site",
-    "plaza",
     "size"
    ]
   },
   "royal_tropical_institute": {
-   "score": null,
+   "score": 7.5,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:monument",
     "place:theatre_venue",
     "size"
    ]
   },
   "waterlooplein": {
-   "score": null,
+   "score": 16.7,
    "pinned": true,
    "signals": [
     "footprint",
     "place:historic_site",
-    "size",
-    "wikidata"
-   ]
-  },
-  "monument_indi_nederland": {
-   "score": 9.0,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "heritage",
-    "historic=memorial",
-    "place:monument",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 12
   },
-  "deutzenhofje": {
-   "score": 8.8,
-   "pinned": false,
+  "royal_theater_carr": {
+   "score": 13.0,
+   "pinned": true,
    "signals": [
     "footprint",
-    "heritage",
-    "place:monument",
+    "place:theatre_venue",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 7
+  },
+  "national_monument": {
+   "score": 14.4,
+   "pinned": true,
+   "signals": [
+    "place:monument",
+    "sitelinks",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 13
+  },
+  "basilica_of_saint_nicholas": {
+   "score": 17.4,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "kind=church",
+    "names in several languages",
+    "place:christian_place_of_worship",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 15
+  },
+  "allard_pierson_museum": {
+   "score": 17.3,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 17
+  },
+  "sexmuseum_amsterdam": {
+   "score": 15.8,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 14
+  },
+  "ons_lieve_heer_op_solder": {
+   "score": 15.7,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "place:museum",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 14
   }
  },
- "landmark_candidates": 701,
+ "landmark_candidates": 542,
  "landmark_pins_not_found": [],
  "quality": {
   "heights_measured": 0.8628,
@@ -571,11 +763,25 @@
    "OpenStreetMap": 38792,
    "Microsoft ML Buildings": 99
   },
-  "landmarks_pinned": 42,
-  "landmarks_auto": 2
+  "landmarks_pinned": 44,
+  "landmarks_auto": 4
  },
- "elapsed_s": 3.7,
+ "landmark_enrichment": {
+  "wikipedia_articles": 399,
+  "wikipedia_matched": {
+   "name": 74,
+   "id": 39,
+   "not a place": 164,
+   "new": 88,
+   "inside": 8,
+   "names_not_checked": 0
+  },
+  "osm_tagged_elements": 0,
+  "osm_only_candidates": 0,
+  "wikidata_items_counted": 0
+ },
+ "elapsed_s": 10.5,
  "validator": "pass",
- "bytes_gzip": 673540,
- "build": "2026-12-16.0-p1"
+ "bytes_gzip": 674331,
+ "build": "2026-12-16.0-p2"
 }

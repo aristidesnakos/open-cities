@@ -1,6 +1,6 @@
 # Review: New York
 
-Tier: **reviewed**. Reviewed 2026-12-27 by Claude (an AI model), not by a person.
+Tier: **reviewed**. Reviewed 2026-12-27 by Claude (an AI model), not by a person. Landmarks reviewed again 2026-12-28 with the Wikipedia-based ranking.
 
 ## What the review was
 
@@ -17,16 +17,14 @@ Tier: **reviewed**. Reviewed 2026-12-27 by Claude (an AI model), not by a person
 | Heights measured / from floor count / estimated | 98.7% / 0.4% / 1.0% |
 | Footprints from OpenStreetMap | 99.6% |
 | Districts / hills / stations | 28 / 13 / 80 |
-| Landmarks chosen by the reviewer / automatic | 38 / 6 |
+| Landmarks chosen by the reviewer / automatic | 42 / 4 |
 
 ## Known issues
 
-- Not found as a nameable feature: Chrysler Building, New York Public Library, MoMA, City Hall. Their buildings are in the model, but without a landmark entry.
-- Times Square, Bryant Park and Union Square are anchored on a named building or structure at the place, and labelled as such.
 - The extent is Lower and Midtown Manhattan to about 59th Street, plus the facing waterfronts.
 
 ## Landmarks
 
-Chosen by the reviewer: Empire State Building; Grand Central Terminal; One World Trade Center; 9/11 Memorial & Museum; Brooklyn Bridge; Times Square (20 Times Square); 30 Rockefeller Plaza; Flatiron Building; Bryant Park; Washington Square Arch; United Nations Headquarters; Madison Square Garden; St. Patrick's Cathedral; Trinity Church; New York Stock Exchange; Woolworth Building; Charging Bull; Vessel; Whitney Museum of American Art; Intrepid Museum; Carnegie Hall; Radio City Music Hall; Manhattan Bridge; Little Island; Union Square (44 Union Square); Federal Hall National Memorial; Stonewall Inn State Historic Site; Macy's; Hudson Yards; Central Park Zoo; Central Park Tower; Battery Maritime Building; Summit One Vanderbilt; African Burial Ground National Monument; FDR Four Freedoms State Park; Domino Park; Pier 40; 3 World Trade Center.
+Chosen by the reviewer: Empire State Building; Grand Central Terminal; One World Trade Center; 9/11 Memorial & Museum; Brooklyn Bridge; Times Square; 30 Rockefeller Plaza; Flatiron Building; Bryant Park; Washington Square Arch; United Nations Headquarters; Madison Square Garden; St. Patrick's Cathedral; Trinity Church; New York Stock Exchange; Woolworth Building; Charging Bull; Vessel; Whitney Museum of American Art; Intrepid Museum; Carnegie Hall; Radio City Music Hall; Manhattan Bridge; Little Island; Union Square Park; Federal Hall National Memorial; Stonewall Inn State Historic Site; Macy's; Hudson Yards; Central Park Zoo; Central Park Tower; Battery Maritime Building; Summit One Vanderbilt; African Burial Ground National Monument; FDR Four Freedoms State Park; Domino Park; Pier 40; 3 World Trade Center; Chrysler Building; New York Public Library; Museum of Modern Art; New York City Hall.
 
-Automatic, not individually judged: AXA Equitable Center; Bridgeview Dumbo; Dry Dock 1; Helen and Martin Kimmel Center for University Life; Helmsley Building; Elizabeth Street Garden.
+Automatic, ranked by the generator and only skimmed for errors: Madison Square and Madison Square Park; Washington Square Park; USS Intrepid; One57.

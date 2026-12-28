@@ -1,6 +1,6 @@
 {
  "schema": "citycatalog/1",
- "build": "2026-12-16.0-p1",
+ "build": "2026-12-16.0-p2",
  "licence": "ODbL-1.0",
  "attribution": "Map data © OpenStreetMap contributors (ODbL), Overture Maps Foundation. Terrain produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. City slice by Open Cities.",
  "cities": [
@@ -38,11 +38,11 @@
      "frame": "local-equirectangular",
      "km2": 27.98,
      "land_km2": 27.98,
-     "bytes": 2927821,
-     "bytes_gzip": 988853,
+     "bytes": 2929250,
+     "bytes_gzip": 989369,
      "buildings": 59625,
      "roads": 5074,
-     "landmarks": 40,
+     "landmarks": 44,
      "districts": 15,
      "hills": 0,
      "stations": 22,
@@ -58,11 +58,11 @@
        "Google Open Buildings": 2826,
        "Microsoft ML Buildings": 160
       },
-      "landmarks_pinned": 37,
-      "landmarks_auto": 3,
+      "landmarks_pinned": 40,
+      "landmarks_auto": 4,
       "validator": "pass",
       "issues": [
-       "Not found: Conjunto Nacional, Japan House, Centro Cultural São Paulo.",
+       "No landmark entry: Japan House.",
        "5 % of footprints are machine-traced."
       ]
      },
@@ -70,8 +70,8 @@
       "overture": "2026-12-16.0",
       "dem": "Copernicus GLO-30"
      },
-     "build": "2026-12-16.0-p1",
-     "built": "2026-12-27"
+     "build": "2026-12-16.0-p2",
+     "built": "2026-12-28"
     }
    },
    "centre": [
@@ -115,11 +115,11 @@
      "frame": "local-equirectangular",
      "km2": 27.19,
      "land_km2": 27.19,
-     "bytes": 1662022,
-     "bytes_gzip": 544539,
+     "bytes": 1665868,
+     "bytes_gzip": 545808,
      "buildings": 14433,
      "roads": 8627,
-     "landmarks": 44,
+     "landmarks": 53,
      "districts": 11,
      "hills": 0,
      "stations": 58,
@@ -135,11 +135,11 @@
        "Esri Community Maps": 312,
        "Microsoft ML Buildings": 186
       },
-      "landmarks_pinned": 43,
-      "landmarks_auto": 1,
+      "landmarks_pinned": 49,
+      "landmarks_auto": 4,
       "validator": "pass",
       "issues": [
-       "Alexanderplatz is anchored on its station. Potsdamer Platz, Sony Center, Hackesche Höfe and Friedrichstadt-Palast have no entry.",
+       "Alexanderplatz is anchored on its station. Sony Center has no landmark entry.",
        "The extent is Mitte, eastern Tiergarten and northern Kreuzberg."
       ]
      },
@@ -147,8 +147,8 @@
       "overture": "2026-12-16.0",
       "dem": "Copernicus GLO-30"
      },
-     "build": "2026-12-16.0-p1",
-     "built": "2026-12-27"
+     "build": "2026-12-16.0-p2",
+     "built": "2026-12-28"
     }
    },
    "centre": [
@@ -192,11 +192,11 @@
      "frame": "local-equirectangular",
      "km2": 25.07,
      "land_km2": 22.66,
-     "bytes": 2002530,
-     "bytes_gzip": 645131,
+     "bytes": 2004825,
+     "bytes_gzip": 645945,
      "buildings": 26520,
      "roads": 6905,
-     "landmarks": 44,
+     "landmarks": 50,
      "districts": 14,
      "hills": 0,
      "stations": 51,
@@ -212,19 +212,20 @@
        "Microsoft ML Buildings": 271,
        "Instituto Geográfico Nacional (España)": 350
       },
-      "landmarks_pinned": 43,
-      "landmarks_auto": 1,
+      "landmarks_pinned": 46,
+      "landmarks_auto": 4,
       "validator": "pass",
       "issues": [
-       "Not found: Palau de la Música, Palau Sant Jordi."
+       "No landmark entry: Palau Sant Jordi.",
+       "Montjuïc Castle lies just south of the extent."
       ]
      },
      "sources": {
       "overture": "2026-12-16.0",
       "dem": "Copernicus GLO-30"
      },
-     "build": "2026-12-16.0-p1",
-     "built": "2026-12-27"
+     "build": "2026-12-16.0-p2",
+     "built": "2026-12-28"
     }
    },
    "centre": [
@@ -267,11 +268,11 @@
      "frame": "local-equirectangular",
      "km2": 40.4,
      "land_km2": 40.4,
-     "bytes": 4294501,
-     "bytes_gzip": 1392407,
+     "bytes": 4299524,
+     "bytes_gzip": 1393930,
      "buildings": 50701,
      "roads": 15428,
-     "landmarks": 50,
+     "landmarks": 55,
      "districts": 57,
      "hills": 0,
      "stations": 177,
@@ -286,11 +287,10 @@
        "OpenStreetMap": 50361,
        "Microsoft ML Buildings": 340
       },
-      "landmarks_pinned": 48,
-      "landmarks_auto": 2,
+      "landmarks_pinned": 51,
+      "landmarks_auto": 4,
       "validator": "pass",
       "issues": [
-       "Not found: Place des Vosges, Moulin Rouge.",
        "No hills detected, although Montmartre is in the extent. The terrain grid carries it."
       ]
      },
@@ -298,8 +298,8 @@
       "overture": "2026-12-16.0",
       "dem": "Copernicus GLO-30"
      },
-     "build": "2026-12-16.0-p1",
-     "built": "2026-12-27"
+     "build": "2026-12-16.0-p2",
+     "built": "2026-12-28"
     }
    },
    "centre": [
@@ -341,11 +341,11 @@
      "frame": "local-equirectangular",
      "km2": 29.36,
      "land_km2": 29.36,
-     "bytes": 2449217,
-     "bytes_gzip": 806639,
+     "bytes": 2452307,
+     "bytes_gzip": 807818,
      "buildings": 31823,
      "roads": 14326,
-     "landmarks": 50,
+     "landmarks": 53,
      "districts": 92,
      "hills": 0,
      "stations": 66,
@@ -360,11 +360,10 @@
        "OpenStreetMap": 31495,
        "Microsoft ML Buildings": 328
       },
-      "landmarks_pinned": 47,
+      "landmarks_pinned": 50,
       "landmarks_auto": 3,
       "validator": "pass",
       "issues": [
-       "Not found: Borough Market.",
        "Tower Bridge is anchored on its north tower.",
        "Many districts are small derived cells."
       ]
@@ -373,8 +372,8 @@
       "overture": "2026-12-16.0",
       "dem": "Copernicus GLO-30"
      },
-     "build": "2026-12-16.0-p1",
-     "built": "2026-12-27"
+     "build": "2026-12-16.0-p2",
+     "built": "2026-12-28"
     }
    },
    "centre": [
@@ -449,8 +448,8 @@
       "overture": "2026-12-16.0",
       "dem": "Copernicus GLO-30"
      },
-     "build": "2026-12-16.0-p1",
-     "built": "2026-12-27"
+     "build": "2026-12-16.0-p2",
+     "built": "2026-12-28"
     }
    },
    "centre": [
@@ -494,11 +493,11 @@
      "frame": "local-equirectangular",
      "km2": 23.38,
      "land_km2": 11.83,
-     "bytes": 552133,
-     "bytes_gzip": 176852,
+     "bytes": 552493,
+     "bytes_gzip": 176999,
      "buildings": 8316,
      "roads": 2194,
-     "landmarks": 36,
+     "landmarks": 37,
      "districts": 2,
      "hills": 1,
      "stations": 0,
@@ -513,22 +512,23 @@
        "Microsoft ML Buildings": 1737,
        "OpenStreetMap": 6579
       },
-      "landmarks_pinned": 31,
-      "landmarks_auto": 5,
+      "landmarks_pinned": 33,
+      "landmarks_auto": 4,
       "validator": "pass",
       "issues": [
        "Only 2 districts; most of the town has no neighbourhood data.",
        "21 % of footprints are machine-traced, mostly in the southern suburbs. Their shapes are rougher.",
-       "Not found: Kahal Shalom synagogue, Temple of Apollo, Street of the Knights, Mandraki windmills and deer statues, Evangelismos church, the casino.",
-       "About 4 % of heights are real."
+       "No landmark entry: Temple of Apollo, Street of the Knights, Mandraki windmills and deer statues, Evangelismos church, the casino.",
+       "About 4 % of heights are real.",
+       "The Fort of St Nicholas is in the model as an unnamed building at the end of the Mandraki mole, without a landmark entry: the only named record for it in the source is about 400 m away."
       ]
      },
      "sources": {
       "overture": "2026-12-16.0",
       "dem": "Copernicus GLO-30"
      },
-     "build": "2026-12-16.0-p1",
-     "built": "2026-12-27"
+     "build": "2026-12-16.0-p2",
+     "built": "2026-12-28"
     }
    },
    "centre": [
@@ -572,11 +572,11 @@
      "frame": "local-equirectangular",
      "km2": 29.59,
      "land_km2": 20.15,
-     "bytes": 1429408,
-     "bytes_gzip": 470836,
+     "bytes": 1430418,
+     "bytes_gzip": 471164,
      "buildings": 26374,
      "roads": 6096,
-     "landmarks": 40,
+     "landmarks": 42,
      "districts": 24,
      "hills": 0,
      "stations": 11,
@@ -591,12 +591,11 @@
        "OpenStreetMap": 25912,
        "Microsoft ML Buildings": 462
       },
-      "landmarks_pinned": 35,
-      "landmarks_auto": 5,
+      "landmarks_pinned": 40,
+      "landmarks_auto": 2,
       "validator": "pass",
       "issues": [
        "No hills are detected (the upper town rises steadily, without separate summits). The terrain grid still carries the slope.",
-       "Not found in the source under any name tried: Acheiropoietos, Hosios David, Kapani market, the Umbrellas sculpture, the Alexander statue.",
        "About 10 % of heights are real."
       ]
      },
@@ -604,8 +603,8 @@
       "overture": "2026-12-16.0",
       "dem": "Copernicus GLO-30"
      },
-     "build": "2026-12-16.0-p1",
-     "built": "2026-12-27"
+     "build": "2026-12-16.0-p2",
+     "built": "2026-12-28"
     }
    },
    "centre": [
@@ -649,11 +648,11 @@
      "frame": "local-equirectangular",
      "km2": 29.38,
      "land_km2": 29.35,
-     "bytes": 2376259,
-     "bytes_gzip": 792434,
+     "bytes": 2378073,
+     "bytes_gzip": 792881,
      "buildings": 44692,
      "roads": 12093,
-     "landmarks": 40,
+     "landmarks": 44,
      "districts": 251,
      "hills": 3,
      "stations": 76,
@@ -669,12 +668,12 @@
        "doi:10.5281/zenodo.8174931": 474,
        "Microsoft ML Buildings": 188
       },
-      "landmarks_pinned": 35,
-      "landmarks_auto": 5,
+      "landmarks_pinned": 40,
+      "landmarks_auto": 4,
       "validator": "pass",
       "issues": [
        "The weakest reviewed city. Only 16 % of heights are real.",
-       "Not found under any name tried: Zojo-ji main hall, Yasukuni main shrine, Kanda Myojin, Hie Shrine, Hibiya Park, Tsukiji market, Tokyo Dome. Zojo-ji and Yasukuni are represented by a gate and an assembly hall.",
+       "No landmark entry: Kanda Myojin, Tsukiji market, Tokyo Dome.",
        "Districts are chome-level cells, which is too fine for most uses.",
        "Features with only a Japanese name keep it untranslated."
       ]
@@ -683,8 +682,8 @@
       "overture": "2026-12-16.0",
       "dem": "Copernicus GLO-30"
      },
-     "build": "2026-12-16.0-p1",
-     "built": "2026-12-27"
+     "build": "2026-12-16.0-p2",
+     "built": "2026-12-28"
     }
    },
    "centre": [
@@ -728,11 +727,11 @@
      "frame": "local-equirectangular",
      "km2": 19.7,
      "land_km2": 19.7,
-     "bytes": 2048752,
-     "bytes_gzip": 673540,
+     "bytes": 2051182,
+     "bytes_gzip": 674331,
      "buildings": 38891,
      "roads": 6293,
-     "landmarks": 44,
+     "landmarks": 48,
      "districts": 24,
      "hills": 0,
      "stations": 10,
@@ -747,11 +746,11 @@
        "OpenStreetMap": 38792,
        "Microsoft ML Buildings": 99
       },
-      "landmarks_pinned": 42,
-      "landmarks_auto": 2,
+      "landmarks_pinned": 44,
+      "landmarks_auto": 4,
       "validator": "pass",
       "issues": [
-       "Not found: Nieuwe Kerk, Begijnhof, Carré.",
+       "No landmark entry: Nieuwe Kerk, Begijnhof.",
        "Canals are in the water layer."
       ]
      },
@@ -759,8 +758,8 @@
       "overture": "2026-12-16.0",
       "dem": "Copernicus GLO-30"
      },
-     "build": "2026-12-16.0-p1",
-     "built": "2026-12-27"
+     "build": "2026-12-16.0-p2",
+     "built": "2026-12-28"
     }
    },
    "centre": [
@@ -804,11 +803,11 @@
      "frame": "local-equirectangular",
      "km2": 42.68,
      "land_km2": 30.32,
-     "bytes": 2113635,
-     "bytes_gzip": 679190,
+     "bytes": 2115394,
+     "bytes_gzip": 679805,
      "buildings": 29239,
      "roads": 8354,
-     "landmarks": 44,
+     "landmarks": 46,
      "districts": 28,
      "hills": 13,
      "stations": 80,
@@ -823,12 +822,10 @@
        "OpenStreetMap": 29122,
        "Microsoft ML Buildings": 117
       },
-      "landmarks_pinned": 38,
-      "landmarks_auto": 6,
+      "landmarks_pinned": 42,
+      "landmarks_auto": 4,
       "validator": "pass",
       "issues": [
-       "Not found as a nameable feature: Chrysler Building, New York Public Library, MoMA, City Hall. Their buildings are in the model, but without a landmark entry.",
-       "Times Square, Bryant Park and Union Square are anchored on a named building or structure at the place, and labelled as such.",
        "The extent is Lower and Midtown Manhattan to about 59th Street, plus the facing waterfronts."
       ]
      },
@@ -836,8 +833,8 @@
       "overture": "2026-12-16.0",
       "dem": "Copernicus GLO-30"
      },
-     "build": "2026-12-16.0-p1",
-     "built": "2026-12-27"
+     "build": "2026-12-16.0-p2",
+     "built": "2026-12-28"
     }
    },
    "centre": [
@@ -880,11 +877,11 @@
      "frame": "local-equirectangular",
      "km2": 20.53,
      "land_km2": 16.31,
-     "bytes": 1092172,
-     "bytes_gzip": 347233,
+     "bytes": 1093076,
+     "bytes_gzip": 347374,
      "buildings": 17211,
      "roads": 4417,
-     "landmarks": 42,
+     "landmarks": 48,
      "districts": 15,
      "hills": 2,
      "stations": 20,
@@ -899,11 +896,11 @@
        "OpenStreetMap": 17130,
        "Microsoft ML Buildings": 81
       },
-      "landmarks_pinned": 39,
-      "landmarks_auto": 3,
+      "landmarks_pinned": 44,
+      "landmarks_auto": 4,
       "validator": "pass",
       "issues": [
-       "Not found: Ghirardelli Square, Chase Center, Musée Mécanique, Salesforce Park. Union Square and Washington Square exist only as a station and a building, so they were left out.",
+       "No landmark entry: Chase Center. Salesforce Park is on the roof of the Salesforce Transit Center and has no entry of its own.",
        "Bay Bridge is anchored where it meets the shore."
       ]
      },
@@ -911,8 +908,8 @@
       "overture": "2026-12-16.0",
       "dem": "Copernicus GLO-30"
      },
-     "build": "2026-12-16.0-p1",
-     "built": "2026-12-27"
+     "build": "2026-12-16.0-p2",
+     "built": "2026-12-28"
     }
    },
    "centre": [

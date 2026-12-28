@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:58:41Z",
+ "generated_at": "2026-12-28T03:13:10Z",
  "bbox_deg": [
   22.915,
   40.605,
@@ -8,7 +8,7 @@
  ],
  "extent_km2": 29.59,
  "land_km2": 20.15,
- "bytes": 1429408,
+ "bytes": 1430418,
  "bytes_per_key": {
   "schema": 15,
   "name": 17,
@@ -31,7 +31,7 @@
   "trees": 6229,
   "hills": 2,
   "terrain": 94568,
-  "landmarks": 10303
+  "landmarks": 11331
  },
  "counts": {
   "proj": 4,
@@ -50,7 +50,7 @@
   "trees": 561,
   "hills": 0,
   "terrain": 7,
-  "landmarks": 40
+  "landmarks": 42
  },
  "building_stats": {
   "kinds": {
@@ -112,101 +112,136 @@
  "hills": {},
  "landmarks": {
   "white_tower": {
-   "score": null,
+   "score": 21.7,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "large park",
+    "names in several languages",
     "place:monument",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 32
   },
   "arch_of_galerius_kamara": {
-   "score": null,
+   "score": 21.0,
    "pinned": true,
    "signals": [
     "footprint",
+    "names in several languages",
     "place:historic_site",
     "place:monument",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 26
   },
   "rotunda": {
-   "score": null,
+   "score": 4.2,
    "pinned": true,
    "signals": [
     "footprint",
+    "names in several languages",
     "place:christian_place_of_worship",
     "size"
    ]
   },
   "hagia_sophia": {
-   "score": null,
+   "score": 18.3,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 28
   },
   "hagios_demetrios": {
-   "score": null,
+   "score": 20.3,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
+    "names in several languages",
     "place:christian_place_of_worship",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 35
   },
   "aristotelous_square": {
-   "score": null,
+   "score": 21.3,
    "pinned": true,
    "signals": [
     "footprint",
     "historic=monument",
     "place:monument",
     "plaza",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 18
   },
   "archaeological_museum_of_thessaloniki": {
-   "score": null,
+   "score": 24.2,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=museum",
+    "names in several languages",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 24
   },
   "museum_of_byzantine_culture": {
-   "score": null,
+   "score": 22.1,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=museum",
+    "names in several languages",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 14
   },
   "ote_tower": {
-   "score": null,
+   "score": 18.3,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
     "place:monument",
+    "sitelinks",
     "size",
     "tourism=attraction",
-    "wikidata"
-   ]
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 12
   },
   "trigonion_tower": {
-   "score": null,
+   "score": 2.1,
    "pinned": true,
    "signals": [
     "defensive",
@@ -215,7 +250,7 @@
    ]
   },
   "heptapyrgion": {
-   "score": null,
+   "score": 2.2,
    "pinned": true,
    "signals": [
     "footprint",
@@ -224,104 +259,147 @@
    ]
   },
   "alaca_imaret": {
-   "score": null,
+   "score": 17.0,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 17
   },
   "yeni_mosque": {
-   "score": null,
+   "score": 16.9,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 17
   },
   "bezesteni": {
-   "score": null,
+   "score": 13.2,
    "pinned": true,
    "signals": [
     "footprint",
+    "mundane",
+    "names in several languages",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 6
   },
   "modiano_market": {
-   "score": null,
+   "score": 15.1,
    "pinned": true,
    "signals": [
     "footprint",
+    "mundane",
+    "names in several languages",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 9
   },
   "eleftherias_square": {
-   "score": null,
+   "score": 14.1,
    "pinned": true,
    "signals": [
     "footprint",
     "plaza",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 8
   },
   "panagia_chalkeon": {
-   "score": null,
+   "score": 18.4,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
+    "names in several languages",
     "place:christian_place_of_worship",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 18
   },
   "royal_theatre": {
-   "score": null,
+   "score": 15.6,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:theatre_venue",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 8
   },
   "city_hall": {
-   "score": null,
+   "score": 5.0,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "size"
    ]
   },
   "bey_hamam": {
-   "score": null,
+   "score": 14.2,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 10
   },
   "jewish_museum_of_thessaloniki": {
-   "score": null,
+   "score": 20.3,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=museum",
+    "names in several languages",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 15
   },
   "pasha_s_gardens": {
-   "score": null,
+   "score": 5.0,
    "pinned": true,
    "signals": [
     "footprint",
@@ -331,40 +409,49 @@
    ]
   },
   "kaftanzoglio_stadium": {
-   "score": null,
+   "score": 16.9,
    "pinned": true,
    "signals": [
     "footprint",
+    "sitelinks",
     "size",
     "stadium",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 22
   },
   "toumba_stadium": {
-   "score": null,
+   "score": 18.5,
    "pinned": true,
    "signals": [
     "footprint",
     "place:stadium_arena",
+    "sitelinks",
     "size",
     "stadium",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 27
   },
   "macedonian_museum_of_contemporary_art": {
-   "score": null,
+   "score": 19.7,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=museum",
+    "names in several languages",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 10
   },
   "chain_tower": {
-   "score": null,
+   "score": 8.7,
    "pinned": true,
    "signals": [
     "defensive",
@@ -377,19 +464,23 @@
    ]
   },
   "church_of_the_holy_apostles": {
-   "score": null,
+   "score": 19.0,
    "pinned": true,
    "signals": [
     "footprint",
-    "heritage",
-    "historic=cistern",
-    "historic=reservoir_covered",
+    "kind=church",
+    "names in several languages",
+    "place:christian_place_of_worship",
+    "place:historic_site",
+    "sitelinks",
     "size",
-    "wikidata"
-   ]
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 15
   },
   "pasha_hamam": {
-   "score": null,
+   "score": 4.2,
    "pinned": true,
    "signals": [
     "footprint",
@@ -398,83 +489,116 @@
    ]
   },
   "government_house": {
-   "score": null,
+   "score": 12.7,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 8
   },
   "roman_forum_ancient_agora": {
-   "score": null,
+   "score": 3.0,
    "pinned": true,
    "signals": [
     "place:historic_site"
    ]
   },
   "vlatades_monastery": {
-   "score": null,
+   "score": 17.3,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
+    "names in several languages",
     "place:christian_place_of_worship",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 17
   },
   "museum_of_the_macedonian_struggle": {
-   "score": null,
+   "score": 3.0,
    "pinned": true,
    "signals": [
     "place:museum"
    ]
   },
   "navarinou_square_palace_of_galerius": {
-   "score": null,
+   "score": 10.8,
    "pinned": true,
    "signals": [
     "footprint",
+    "sitelinks",
     "size",
-    "wikidata"
-   ]
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 4
   },
   "thessaloniki_museum_of_cinema": {
-   "score": null,
+   "score": 18.1,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=museum",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 13
   },
   "metropolitan_cathedral": {
-   "score": null,
+   "score": 2.1,
    "pinned": true,
    "signals": [
     "footprint",
+    "mundane",
     "place:christian_place_of_worship",
     "place:museum",
     "size"
    ]
   },
-  "baptistery_of_st_john_the_baptist": {
-   "score": 9.9,
-   "pinned": false,
+  "church_of_the_acheiropoietos": {
+   "score": 16.9,
+   "pinned": true,
    "signals": [
     "footprint",
-    "heritage",
-    "historic=church",
-    "place:christian_place_of_worship",
-    "place:historic_site",
+    "kind=church",
+    "names in several languages",
+    "sitelinks",
     "size",
-    "wikidata"
-   ]
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 20
   },
-  "the_garden_of_alexander": {
-   "score": 7.0,
-   "pinned": false,
+  "church_of_hosios_david": {
+   "score": 17.1,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "kind=church",
+    "names in several languages",
+    "place:christian_place_of_worship",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 16
+  },
+  "alexander_the_great_statue": {
+   "score": 5.8,
+   "pinned": true,
    "signals": [
     "footprint",
     "place:monument",
@@ -482,40 +606,55 @@
     "wikidata"
    ]
   },
-  "archaeological_museum_of_ancient_roman_f": {
-   "score": 6.0,
+  "the_umbrellas_zongolopoulos": {
+   "score": 1.5,
+   "pinned": true,
+   "signals": [
+    "wikidata"
+   ]
+  },
+  "kapani_market": {
+   "score": 8.5,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "size",
+    "tourism=attraction",
+    "wikidata",
+    "wikipedia"
+   ]
+  },
+  "war_museum_of_thessaloniki": {
+   "score": 18.2,
    "pinned": false,
    "signals": [
     "footprint",
     "kind=museum",
-    "place:museum",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 13
   },
-  "st_george": {
-   "score": 6.0,
+  "church_of_st_nicholas_orphanos": {
+   "score": 17.9,
    "pinned": false,
    "signals": [
     "footprint",
     "kind=church",
+    "names in several languages",
     "place:christian_place_of_worship",
-    "plaza",
-    "size"
-   ]
-  },
-  "kyrillou_methodiou_church": {
-   "score": 5.5,
-   "pinned": false,
-   "signals": [
-    "footprint",
-    "kind=church",
-    "large park",
-    "place:christian_place_of_worship",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 18
   }
  },
- "landmark_candidates": 159,
+ "landmark_candidates": 171,
  "landmark_pins_not_found": [],
  "quality": {
   "heights_measured": 0.0047,
@@ -527,11 +666,26 @@
    "OpenStreetMap": 25912,
    "Microsoft ML Buildings": 462
   },
-  "landmarks_pinned": 35,
-  "landmarks_auto": 5
+  "landmarks_pinned": 40,
+  "landmarks_auto": 2
  },
- "elapsed_s": 3.7,
+ "landmark_enrichment": {
+  "wikipedia_articles": 129,
+  "wikipedia_matched": {
+   "id": 12,
+   "name": 40,
+   "inside": 9,
+   "not a place": 12,
+   "new": 15,
+   "names_not_checked": 0,
+   "title": 2
+  },
+  "osm_tagged_elements": 0,
+  "osm_only_candidates": 0,
+  "wikidata_items_counted": 0
+ },
+ "elapsed_s": 4.0,
  "validator": "pass",
- "bytes_gzip": 470836,
- "build": "2026-12-16.0-p1"
+ "bytes_gzip": 471164,
+ "build": "2026-12-16.0-p2"
 }

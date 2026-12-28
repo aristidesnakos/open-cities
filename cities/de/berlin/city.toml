@@ -5,7 +5,7 @@ local_lang = "de"
 country = "DE"
 continent = "EU"
 tier = "reviewed"
-issues = ["Alexanderplatz is anchored on its station. Potsdamer Platz, Sony Center, Hackesche Höfe and Friedrichstadt-Palast have no entry.", "The extent is Mitte, eastern Tiergarten and northern Kreuzberg."]
+issues = ["Alexanderplatz is anchored on its station. Sony Center has no landmark entry.", "The extent is Mitte, eastern Tiergarten and northern Kreuzberg."]
 tags = ["capital", "river", "flat", "metro"]
 
 [extents.centre]
@@ -14,7 +14,7 @@ origin = [52.5163, 13.3777]                # lat, lon of local (0,0): Brandenbur
 origin_name = "Brandenburg Gate"
 
 [landmarks]
-limit = 44
+limit = 53
 pin = [
   "Brandenburg Gate",
   "Reichstag Building",
@@ -42,16 +42,16 @@ pin = [
   "Neue Wache",
   "Konzerthaus",
   "Staatsoper",
-  "Humboldt-Universität",
+  "Humboldt University of Berlin",
   "Philharmonie",
   "Neue Nationalgalerie",
   "Lustgarten",
   "Neue Synagoge",
   "Großer Stern",
   "Bundeskanzleramt",
-  "Sowjetisches Ehrenmal",
+  "Sowjetisches Ehrenmal=Soviet War Memorial Tiergarten",
   "Französischer Dom",
-  "Deutscher Dom",
+  "Deutscher Dom=Deutscher Dom",
   "Märkisches Museum",
   "Tränenpalast",
   "Denkmal für die ermordeten Juden Europas=Memorial to the Murdered Jews of Europe",
@@ -61,5 +61,9 @@ pin = [
   "Gemäldegalerie am Kulturforum=Gemäldegalerie",
   "Leipziger Platz",
   "Platz der Republik",
+  "Potsdamer Platz",
+  "Friedrichstadt-Palast",
+  "Hackesche Höfe",
+  "St. Hedwig's Cathedral",
 ]
-drop = []
+drop = ["^Zeughaus$"]

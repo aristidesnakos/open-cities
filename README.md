@@ -14,17 +14,17 @@ Open `index.html` through any static web server (or GitHub Pages) to look at eve
 | City | Path | Tier | Buildings | Heights that are real | Footprints from OSM | Landmarks | File |
 |---|---|---|---|---|---|---|---|
 | Athens | `gr/athens` | curated | 54,428 | 6 % | 99 % | 37 | 2.8 MB |
-| Thessaloniki | `gr/thessaloniki` | reviewed | 26,374 | 10 % | 98 % | 40 | 1.4 MB |
-| Rhodes | `gr/rhodes` | reviewed | 8,316 | 4 % | 79 % | 36 | 0.6 MB |
-| New York | `us/new-york` | reviewed | 29,239 | 99 % | 100 % | 44 | 2.1 MB |
-| San Francisco | `us/san-francisco` | reviewed | 17,211 | 95 % | 100 % | 42 | 1.1 MB |
-| São Paulo | `br/sao-paulo` | reviewed | 59,625 | 93 % | 95 % | 40 | 2.9 MB |
-| Amsterdam | `nl/amsterdam` | reviewed | 38,891 | 88 % | 100 % | 44 | 2.0 MB |
-| Berlin | `de/berlin` | reviewed | 14,433 | 80 % | 97 % | 44 | 1.7 MB |
-| Barcelona | `es/barcelona` | reviewed | 26,520 | 73 % | 98 % | 44 | 2.0 MB |
-| Paris | `fr/paris` | reviewed | 50,701 | 69 % | 99 % | 50 | 4.3 MB |
-| London | `gb/london` | reviewed | 31,823 | 54 % | 99 % | 50 | 2.4 MB |
-| Tokyo | `jp/tokyo` | reviewed | 44,692 | 16 % | 99 % | 40 | 2.4 MB |
+| Thessaloniki | `gr/thessaloniki` | reviewed | 26,374 | 10 % | 98 % | 42 | 1.4 MB |
+| Rhodes | `gr/rhodes` | reviewed | 8,316 | 4 % | 79 % | 37 | 0.6 MB |
+| New York | `us/new-york` | reviewed | 29,239 | 99 % | 100 % | 46 | 2.1 MB |
+| San Francisco | `us/san-francisco` | reviewed | 17,211 | 95 % | 100 % | 48 | 1.1 MB |
+| São Paulo | `br/sao-paulo` | reviewed | 59,625 | 93 % | 95 % | 44 | 2.9 MB |
+| Amsterdam | `nl/amsterdam` | reviewed | 38,891 | 88 % | 100 % | 48 | 2.1 MB |
+| Berlin | `de/berlin` | reviewed | 14,433 | 80 % | 97 % | 53 | 1.7 MB |
+| Barcelona | `es/barcelona` | reviewed | 26,520 | 73 % | 98 % | 50 | 2.0 MB |
+| Paris | `fr/paris` | reviewed | 50,701 | 69 % | 99 % | 55 | 4.3 MB |
+| London | `gb/london` | reviewed | 31,823 | 54 % | 99 % | 53 | 2.5 MB |
+| Tokyo | `jp/tokyo` | reviewed | 44,692 | 16 % | 99 % | 44 | 2.4 MB |
 
 Each is the city centre, roughly 5 x 5 km. Files are about a third of this size gzipped.
 `catalog.json` has the same numbers in machine-readable form.
@@ -83,8 +83,23 @@ python3 build_all.py <cc>/<slug>
 ```
 
 A build reads Overture Maps and the Copernicus elevation model straight from their public
-buckets. It takes one to two minutes per city and needs no account or key. Paths and names
-follow [NAMING.md](NAMING.md).
+buckets, and asks English Wikipedia which places in the area have articles. It needs no account
+or key. The first build takes a few minutes per city, longer when Wikipedia limits requests.
+
+Landmarks are ranked mainly by how many Wikipedia language editions cover them. Wikipedia's short
+descriptions are used to leave out companies, events and demolished buildings that share an address
+with something on the map. A new city therefore starts from a sensible list;
+`cache/<cc>-<slug>-centre/candidates.json` has every candidate in order. Then edit `[landmarks]` in the recipe: `pin` always includes a place (and can rename it with
+`"name in the data=Name to show"`), `drop` excludes one, `limit` sets the total. Pins that match
+nothing are listed in `city.meta.json` under `landmark_pins_not_found`.
+
+If Wikipedia cannot be reached the build still finishes with a weaker ranking. In
+`city.meta.json`, `landmark_enrichment` says what was used; `names_not_checked` above 0 means the
+lookup was cut short, and running the build again finishes it. OpenStreetMap tags (Overpass) and
+Wikidata counts are used too when those hosts are reachable, but that path has not been tested yet.
+`python3 cityslice/bench_landmarks.py` scores the ranking against the hand-picked Athens landmarks.
+
+Paths and names follow [NAMING.md](NAMING.md).
 
 ## Layout
 
@@ -104,7 +119,7 @@ index.html, viewer/     3D viewer
 - Tunnels and underground metro lines are left out. Bridges are drawn on the ground.
 - Landmarks are whatever the open sources name. Some famous places are missing because they are not a separately named feature in the source; each `REVIEW.md` lists them.
 - Terrain is a 30 m surface model: roofs and tree canopy leak into it in dense areas.
-- The Wikidata ids of the non-Greek cities and the project name were not checked against external sources when this set was built.
+- The project name was not checked against existing projects or trademarks.
 
 ## Licence
 

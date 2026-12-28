@@ -5,7 +5,7 @@ local_lang = "el"
 country = "GR"
 continent = "EU"
 tier = "reviewed"
-issues = ["Only 2 districts; most of the town has no neighbourhood data.", "21 % of footprints are machine-traced, mostly in the southern suburbs. Their shapes are rougher.", "Not found: Kahal Shalom synagogue, Temple of Apollo, Street of the Knights, Mandraki windmills and deer statues, Evangelismos church, the casino.", "About 4 % of heights are real."]
+issues = ["Only 2 districts; most of the town has no neighbourhood data.", "21 % of footprints are machine-traced, mostly in the southern suburbs. Their shapes are rougher.", "No landmark entry: Temple of Apollo, Street of the Knights, Mandraki windmills and deer statues, Evangelismos church, the casino.", "About 4 % of heights are real.", "The Fort of St Nicholas is in the model as an unnamed building at the end of the Mandraki mole, without a landmark entry: the only named record for it in the source is about 400 m away."]
 tags = ["coastal", "island", "port", "walled"]
 
 [extents.centre]
@@ -14,13 +14,12 @@ origin = [36.4456, 28.2242]                # lat, lon of local (0,0): Palace of 
 origin_name = "Palace of the Grand Master"
 
 [landmarks]
-limit = 36
+limit = 37
 pin = [
   "Palace of the Grand Master",
   "Acropolis of Rhodes",
   "Archaeological Museum=Archaeological Museum (Hospital of the Knights)",
   "limani Mandraki=Mandraki Harbour",
-  "Frourio Agiou Nikolaou=Fort of St Nicholas",
   "Enydreio=Aquarium of Rhodes",
   "D'Amboise Gate",
   "Roloi=Roloi Clock Tower",
@@ -49,5 +48,6 @@ pin = [
   "Pyli Agiou Ioannou=Gate of St John (Koskinou Gate)",
   "Promachonas Del Kareto=Del Carretto Bastion",
   "Ichos kai Fos=Sound and Light Garden",
+  "Kahal Shalom Synagogue",
 ]
-drop = ["Mouseio Neoellinikis", "Korakonero", "Pefkakia", "Charitou", "Laografiko"]
+drop = ["Colossus", "Mouseio Neoellinikis", "Korakonero", "Pefkakia", "Charitou", "Laografiko"]

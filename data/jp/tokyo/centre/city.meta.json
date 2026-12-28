@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:58:50Z",
+ "generated_at": "2026-12-28T03:14:02Z",
  "bbox_deg": [
   139.735,
   35.655,
@@ -8,7 +8,7 @@
  ],
  "extent_km2": 29.38,
  "land_km2": 29.35,
- "bytes": 2376259,
+ "bytes": 2378073,
  "bytes_per_key": {
   "schema": 15,
   "name": 10,
@@ -31,7 +31,7 @@
   "trees": 27753,
   "hills": 3004,
   "terrain": 88354,
-  "landmarks": 13214
+  "landmarks": 15002
  },
  "counts": {
   "proj": 4,
@@ -50,7 +50,7 @@
   "trees": 2251,
   "hills": 3,
   "terrain": 7,
-  "landmarks": 40
+  "landmarks": 44
  },
  "building_stats": {
   "kinds": {
@@ -342,168 +342,223 @@
  },
  "landmarks": {
   "tokyo_tower": {
-   "score": null,
+   "score": 29.8,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:museum",
+    "sitelinks",
     "size",
     "tourism=attraction",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 70
   },
   "imperial_palace": {
-   "score": null,
+   "score": 25.4,
    "pinned": true,
    "signals": [
     "footprint",
+    "names in several languages",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 44
   },
   "tokyo_station": {
-   "score": null,
+   "score": 10.0,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:art_gallery",
     "place:historic_site",
     "size"
    ]
   },
   "nihonbashi": {
-   "score": null,
+   "score": 13.5,
    "pinned": true,
    "signals": [
     "footprint",
     "place:historic_site",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 5
   },
   "tokyo_international_forum": {
-   "score": null,
+   "score": 20.3,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:art_gallery",
     "place:theatre_venue",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 21
   },
   "hama_rikyu_gardens": {
-   "score": null,
+   "score": 15.8,
    "pinned": true,
    "signals": [
     "footprint",
     "large park",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 18
   },
   "national_diet_building": {
-   "score": null,
+   "score": 13.4,
    "pinned": true,
    "signals": [
     "footprint",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 5
   },
   "kabukiza_theatre": {
-   "score": null,
+   "score": 13.2,
    "pinned": true,
    "signals": [
     "footprint",
-    "kind=civic",
-    "place:theatre_venue",
-    "size"
-   ]
+    "mundane",
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 16
   },
   "nippon_budokan": {
-   "score": null,
+   "score": 22.4,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 37
   },
   "nijubashi_bridge": {
-   "score": null,
+   "score": 3.5,
    "pinned": true,
    "signals": [
-    "footprint",
-    "size",
     "wikidata",
     "wikipedia"
    ]
   },
   "edo_tokyo_museum": {
-   "score": null,
+   "score": 22.7,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=museum",
+    "names in several languages",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 17
   },
   "ryogoku_kokugikan": {
-   "score": null,
+   "score": 8.0,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
+    "names in several languages",
     "place:stadium_arena",
     "size"
    ]
   },
   "kokyo_gaien_national_garden": {
-   "score": null,
+   "score": 13.2,
    "pinned": true,
    "signals": [
     "footprint",
     "large park",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 7
   },
   "national_museum_of_modern_art_tokyo": {
-   "score": null,
+   "score": 22.8,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=museum",
+    "names in several languages",
     "place:museum",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 22
   },
   "wako": {
-   "score": null,
+   "score": 9.8,
    "pinned": true,
    "signals": [
     "footprint",
-    "size"
-   ]
+    "mundane",
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 5
   },
   "toranomon_hills_mori_tower": {
-   "score": null,
+   "score": 16.6,
    "pinned": true,
    "signals": [
     "footprint",
+    "mundane",
+    "names in several languages",
     "place:historic_site",
-    "size"
-   ]
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 14
   },
   "shiba_park": {
-   "score": null,
+   "score": 7.0,
    "pinned": true,
    "signals": [
     "footprint",
@@ -514,7 +569,7 @@
    ]
   },
   "kachidoki_bridge": {
-   "score": null,
+   "score": 6.0,
    "pinned": true,
    "signals": [
     "footprint",
@@ -524,7 +579,17 @@
    ]
   },
   "kiyosu_bridge": {
-   "score": null,
+   "score": 6.0,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ]
+  },
+  "yushima_seido": {
+   "score": 6.0,
    "pinned": true,
    "signals": [
     "footprint",
@@ -534,37 +599,56 @@
    ]
   },
   "akihabara": {
-   "score": null,
+   "score": 16.2,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 5
   },
   "holy_resurrection_cathedral_nikolai_do": {
-   "score": null,
+   "score": 15.8,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=church",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 15
   },
-  "fukagawa_fud_son": {
-   "score": null,
+  "kyu_shiba_rikyu_garden": {
+   "score": 7.0,
    "pinned": true,
    "signals": [
     "footprint",
-    "kind=church",
     "large park",
     "size",
     "wikidata",
     "wikipedia"
    ]
   },
+  "fukagawa_fud_son": {
+   "score": 5.1,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "kind=church",
+    "names in several languages",
+    "size"
+   ]
+  },
   "hijiribashi_saints_bridge": {
-   "score": null,
+   "score": 8.6,
    "pinned": true,
    "signals": [
     "footprint",
@@ -575,62 +659,81 @@
    ]
   },
   "hibiya_public_hall": {
-   "score": null,
+   "score": 13.8,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "large park",
+    "names in several languages",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 4
   },
   "bank_of_japan": {
-   "score": null,
+   "score": 4.0,
    "pinned": true,
    "signals": [
     "footprint",
+    "names in several languages",
     "size"
    ]
   },
-  "zojo_ji_daimon_gate": {
-   "score": null,
-   "pinned": true,
-   "signals": [
-    "place:historic_site"
-   ]
-  },
-  "yasukuni_shrine_assembly_hall": {
-   "score": null,
+  "z_j_ji": {
+   "score": 18.3,
    "pinned": true,
    "signals": [
     "footprint",
+    "kind=church",
+    "names in several languages",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 13
   },
-  "ginza_six": {
-   "score": null,
+  "yasukuni_shrine": {
+   "score": 17.8,
    "pinned": true,
    "signals": [
     "footprint",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 50
+  },
+  "ginza_six": {
+   "score": 3.5,
+   "pinned": true,
+   "signals": [
+    "footprint",
+    "mundane",
+    "names in several languages",
     "place:art_gallery",
     "size"
    ]
   },
   "national_theatre": {
-   "score": null,
+   "score": 16.8,
    "pinned": true,
    "signals": [
     "footprint",
     "kind=civic",
-    "size"
-   ]
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 15
   },
   "chidorigafuchi": {
-   "score": null,
+   "score": 7.0,
    "pinned": true,
    "signals": [
     "footprint",
@@ -641,7 +744,7 @@
    ]
   },
   "imperial_palace_frontal_plaza": {
-   "score": null,
+   "score": 7.0,
    "pinned": true,
    "signals": [
     "footprint",
@@ -651,18 +754,16 @@
    ]
   },
   "wadakura_fountain_park": {
-   "score": null,
+   "score": 3.5,
    "pinned": true,
    "signals": [
     "footprint",
     "large park",
-    "size",
-    "wikidata",
-    "wikipedia"
+    "size"
    ]
   },
   "former_yasuda_gardens": {
-   "score": null,
+   "score": 7.0,
    "pinned": true,
    "signals": [
     "footprint",
@@ -673,7 +774,7 @@
    ]
   },
   "great_kanto_earthquake_memorial_museum": {
-   "score": null,
+   "score": 6.3,
    "pinned": true,
    "signals": [
     "footprint",
@@ -683,7 +784,7 @@
    ]
   },
   "eitai_bridge": {
-   "score": null,
+   "score": 6.0,
    "pinned": true,
    "signals": [
     "footprint",
@@ -692,63 +793,102 @@
     "wikipedia"
    ]
   },
-  "diet_front_garden": {
-   "score": 7.0,
-   "pinned": false,
+  "hibiya_park": {
+   "score": 15.5,
+   "pinned": true,
    "signals": [
     "footprint",
     "large park",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 16
   },
-  "etchujima_park": {
-   "score": 7.0,
-   "pinned": false,
+  "hie_shrine": {
+   "score": 14.0,
+   "pinned": true,
    "signals": [
     "footprint",
-    "large park",
+    "kind=church",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 14
   },
-  "hamacho_park": {
-   "score": 7.0,
-   "pinned": false,
+  "imperial_palace_east_garden": {
+   "score": 15.8,
+   "pinned": true,
    "signals": [
     "footprint",
     "large park",
+    "place:historic_site",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 6
   },
-  "ishikawajima_park": {
-   "score": 7.0,
+  "edo_castle": {
+   "score": 21.0,
    "pinned": false,
    "signals": [
     "footprint",
-    "large park",
+    "names in several languages",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 40
   },
-  "yokoamicho_park": {
-   "score": 7.0,
+  "national_diet_library": {
+   "score": 20.2,
    "pinned": false,
    "signals": [
     "footprint",
-    "large park",
+    "names in several languages",
+    "sitelinks",
     "size",
     "wikidata",
     "wikipedia"
-   ]
+   ],
+   "wikipedias": 68
+  },
+  "shiodome_city_center": {
+   "score": 17.4,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "mundane",
+    "names in several languages",
+    "place:historic_site",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 11
+  },
+  "fukiage_palace": {
+   "score": 16.8,
+   "pinned": false,
+   "signals": [
+    "footprint",
+    "names in several languages",
+    "sitelinks",
+    "size",
+    "wikidata",
+    "wikipedia"
+   ],
+   "wikipedias": 6
   }
  },
- "landmark_candidates": 766,
+ "landmark_candidates": 438,
  "landmark_pins_not_found": [],
  "quality": {
   "heights_measured": 0.0865,
@@ -761,11 +901,26 @@
    "doi:10.5281/zenodo.8174931": 474,
    "Microsoft ML Buildings": 188
   },
-  "landmarks_pinned": 35,
-  "landmarks_auto": 5
+  "landmarks_pinned": 40,
+  "landmarks_auto": 4
  },
- "elapsed_s": 6.6,
+ "landmark_enrichment": {
+  "wikipedia_articles": 410,
+  "wikipedia_matched": {
+   "not a place": 124,
+   "id": 26,
+   "inside": 26,
+   "name": 89,
+   "new": 27,
+   "names_not_checked": 0,
+   "title": 4
+  },
+  "osm_tagged_elements": 0,
+  "osm_only_candidates": 0,
+  "wikidata_items_counted": 0
+ },
+ "elapsed_s": 51.0,
  "validator": "pass",
- "bytes_gzip": 792434,
- "build": "2026-12-16.0-p1"
+ "bytes_gzip": 792881,
+ "build": "2026-12-16.0-p2"
 }
